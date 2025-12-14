@@ -1,0 +1,145 @@
+{
+	code: "fencebarbwire",
+	class: "expres.fenceBarbedWire",
+	behaviors: [ {name: "CanAttach", properties: { sides: ["up", "down"] } }, { name: "RopeTieable" } ],
+	attributes: {
+		supportsUnstableRock: true,
+		isFence: true,
+		particleCollBoxHeight: 1,
+		handbook: {
+			groupBy: ["fencebarbwire-*"],
+			exclude: false,
+			extraSections: [
+				{
+					"title": "expres:block-handbooktitle-expres:block-fencebarbwire",
+					"text":  "expres:block-handbooktext-expres:block-fencebarbwire"
+				}
+			]
+		},
+		
+		collisionDamage: 0.5,
+		damageType: "PiercingAttack",
+		damageTier: 0,
+		generationThreshold: 3
+		
+	},
+	variantgroups: [
+		{ code: "type", states: ["empty", "n", "e", "s", "w", "ne", "ns", "nw", "es", "ew", "sw", "nes", "new", "nsw", "esw", "nesw"] },
+		{ code: "cover", states: ["free", "snow"] }
+	],
+	creativeinventory: { "general": ["fencebarbwire-ew-free"], "decorative": ["fencebarbwire-ew-free"] },	
+	shapebytype: {
+
+		"*-empty-*": { base: "expres:block/metal/fence/barbwire/empty-{cover}" },
+		
+		"*-n-*": { base: "expres:block/metal/fence/barbwire/w-{cover}", rotateY: 270 },
+		"*-e-*": { base: "expres:block/metal/fence/barbwire/w-{cover}", rotateY: 180 },
+		"*-s-*": { base: "expres:block/metal/fence/barbwire/w-{cover}", rotateY: 90 },
+		"*-w-*": { base: "expres:block/metal/fence/barbwire/w-{cover}", rotateY: 0 },
+
+		"*-ns-*": { base: "expres:block/metal/fence/barbwire/ew-{cover}", rotateY: 90 },
+		"*-ew-*": { base: "expres:block/metal/fence/barbwire/ew-{cover}", rotateY: 0 },
+		
+		"*-ne-*": { base: "expres:block/metal/fence/barbwire/sw-{cover}", rotateY: 180 },
+		"*-nw-*": { base: "expres:block/metal/fence/barbwire/sw-{cover}", rotateY: 270 },
+		"*-es-*": { base: "expres:block/metal/fence/barbwire/sw-{cover}", rotateY: 90 },
+		"*-sw-*": { base: "expres:block/metal/fence/barbwire/sw-{cover}", rotateY: 0 },
+		
+		"*-nes-*": { base: "expres:block/metal/fence/barbwire/nsw-{cover}", rotateY: 180 },
+		"*-new-*": { base: "expres:block/metal/fence/barbwire/nsw-{cover}", rotateY: 270 },
+		"*-nsw-*": { base: "expres:block/metal/fence/barbwire/nsw-{cover}", rotateY: 0 },
+		"*-esw-*": { base: "expres:block/metal/fence/barbwire/nsw-{cover}", rotateY: 90 },
+		
+		"*-nesw-*": { base: "expres:block/metal/fence/barbwire/nesw-{cover}", rotateY: 0 }
+
+	},
+	renderpass: "OpaqueNoCull",
+	drawtypeByType: {
+		"*-free": "JSON",
+		"*-snow": "JSONAndSnowLayer",
+	},
+	blockmaterial: "Wood",
+	textures: {
+		"pole": { base: "game:block/wood/oak", overlays: ["game:block/slightlydarker", "expres:block/metal/barbedwire" ] },
+		"wire": { base: "expres:block/metal/barbedwire"	}
+	},
+	sidesolid: {
+		all: false
+	},
+	sideopaque: { all: false },
+	resistance: 3,
+	lightAbsorption: 0,
+	sounds: {
+		"place": "game:block/planks",
+		"hit": "game:block/planks",
+		"break": "game:block/planks",
+		"walk": "game:walk/wood"
+	},
+	selectionboxbytype: {
+		"*-empty-*": { x1: 0.375, y1: 0, z1: 0.375, x2: 0.625, y2: 1.0625, z2: 0.625 },
+		"*-n-*": { x1: 0, y1: 0, z1: 0.375, x2: 0.625, y2: 1.0625, z2:  0.625, rotateY: 270},
+		"*-e-*": { x1: 0, y1: 0, z1: 0.375, x2: 0.625, y2: 1.0625, z2:  0.625, rotateY: 180},
+		"*-s-*": { x1: 0, y1: 0, z1: 0.375, x2: 0.625, y2: 1.0625, z2:  0.625, rotateY: 90},
+		"*-w-*": { x1: 0, y1: 0, z1: 0.375, x2: 0.625, y2: 1.0625, z2:  0.625},
+		
+		"*-ns-*": { x1: 0, y1: 0, z1: 0.375, x2: 1, y2: 1.0625, z2:  0.625, rotateY: 90},
+		"*-gns-*": { x1: 0, y1: 0, z1: 0.375, x2: 1, y2: 1.0625, z2:  0.625, rotateY: 90},
+		"*-ngs-*": { x1: 0, y1: 0, z1: 0.375, x2: 1, y2: 1.0625, z2:  0.625, rotateY: 90},
+		"*-ew-*": { x1: 0, y1: 0, z1: 0.375, x2: 1, y2: 1.0625, z2:  0.625},
+		"*-egw-*": { x1: 0, y1: 0, z1: 0.375, x2: 1, y2: 1.0625, z2:  0.625},
+		"*-gew-*": { x1: 0, y1: 0, z1: 0.375, x2: 1, y2: 1.0625, z2:  0.625},
+	},
+	selectionboxesbytype: {
+		"*-sw-*": [ { x1: 0.375, y1: 0, z1: 0.375, x2: 0.625, y2: 1.0625, z2: 1 }, { x1: 0, y1: 0, z1: 0.375, x2: 0.375, y2: 1.0625, z2: 0.625, rotateY: 0 } ],
+		"*-ne-*": [ { x1: 0.375, y1: 0, z1: 0.375, x2: 0.625, y2: 1.0625, z2: 1, rotateY: 180 }, { x1: 0, y1: 0, z1: 0.375, x2: 0.375, y2: 1.0625, z2: 0.625, rotateY: 180 } ] ,
+		"*-nw-*": [ { x1: 0.375, y1: 0, z1: 0.375, x2: 0.625, y2: 1.0625, z2: 1, rotateY: 270 }, { x1: 0, y1: 0, z1: 0.375, x2: 0.375, y2: 1.0625, z2: 0.625, rotateY: 270 } ],
+		"*-es-*": [ { x1: 0.375, y1: 0, z1: 0.375, x2: 0.625, y2: 1.0625, z2: 1, rotateY: 90 }, { x1: 0, y1: 0, z1: 0.375, x2: 0.375, y2: 1.0625, z2: 0.625, rotateY: 90 } ],
+		
+		"*-nes-*": [ { x1: 0.375, y1: 0, z1: 0, x2: 0.625, y2: 1.0625, z2: 1, rotateY: 180 }, { x1: 0, y1: 0, z1: 0.375, x2: 0.375, y2: 1.0625, z2: 0.625, rotateY: 180 } ],
+		"*-new-*": [ { x1: 0.375, y1: 0, z1: 0, x2: 0.625, y2: 1.0625, z2: 1, rotateY: 270 }, { x1: 0, y1: 0, z1: 0.375, x2: 0.375, y2: 1.0625, z2: 0.625, rotateY: 270 } ],
+		"*-nsw-*": [ { x1: 0.375, y1: 0, z1: 0, x2: 0.625, y2: 1.0625, z2: 1, rotateY: 0 }, { x1: 0, y1: 0, z1: 0.375, x2: 0.375, y2: 1.0625, z2: 0.625, rotateY: 0 } ],
+		"*-esw-*": [ { x1: 0.375, y1: 0, z1: 0, x2: 0.625, y2: 1.0625, z2: 1, rotateY: 90 }, { x1: 0, y1: 0, z1: 0.375, x2: 0.375, y2: 1.0625, z2: 0.625, rotateY: 90 } ],
+		
+		"*-nesw-*": [ { x1: 0.375, y1: 0, z1: 0, x2: 0.625, y2: 1.0625, z2: 1 }, { x1: 0, y1: 0, z1: 0.375, x2: 1, y2: 1.0625, z2: 0.625 } ]
+	},
+	
+	collisionboxbytype: {
+		"*-empty-*": { x1: 0.375, y1: 0, z1: 0.375, x2: 0.625, y2: 1.3125, z2: 0.625 },
+		"*-n-*": { x1: 0, y1: 0, z1: 0.375, x2: 0.625, y2: 1.3125, z2: 0.625, rotateY: 270},
+		"*-e-*": { x1: 0, y1: 0, z1: 0.375, x2: 0.625, y2: 1.3125, z2: 0.625, rotateY: 180},
+		"*-s-*": { x1: 0, y1: 0, z1: 0.375, x2: 0.625, y2: 1.3125, z2: 0.625, rotateY: 90},
+		"*-w-*": { x1: 0, y1: 0, z1: 0.375, x2: 0.625, y2: 1.3125, z2: 0.625},
+		
+		"*-ns-*": { x1: 0, y1: 0, z1: 0.375, x2: 1, y2: 1.3125, z2: 0.625, rotateY: 90},
+		"*-gns-*": { x1: 0, y1: 0, z1: 0.375, x2: 1, y2: 1.3125, z2: 0.625, rotateY: 90},
+		"*-ngs-*": { x1: 0, y1: 0, z1: 0.375, x2: 1, y2: 1.3125, z2: 0.625, rotateY: 90},
+		"*-ew-*": { x1: 0, y1: 0, z1: 0.375, x2: 1, y2: 1.3125, z2: 0.625},
+		"*-egw-*": { x1: 0, y1: 0, z1: 0.375, x2: 1, y2: 1.3125, z2: 0.625},
+		"*-gew-*": { x1: 0, y1: 0, z1: 0.375, x2: 1, y2: 1.3125, z2: 0.625},
+	},
+	collisionboxesbytype: {
+		"*-sw-*": [ { x1: 0.375, y1: 0, z1: 0.375, x2: 0.625, y2: 1.3125, z2: 1 }, { x1: 0, y1: 0, z1: 0.375, x2: 0.375, y2: 1.3125, z2: 0.625, rotateY: 0 } ],
+		"*-ne-*": [ { x1: 0.375, y1: 0, z1: 0.375, x2: 0.625, y2: 1.3125, z2: 1, rotateY: 180 }, { x1: 0, y1: 0, z1: 0.375, x2: 0.375, y2: 1.3125, z2: 0.625, rotateY: 180 } ] ,
+		"*-nw-*": [ { x1: 0.375, y1: 0, z1: 0.375, x2: 0.625, y2: 1.3125, z2: 1, rotateY: 270 }, { x1: 0, y1: 0, z1: 0.375, x2: 0.375, y2: 1.3125, z2: 0.625, rotateY: 270 } ],
+		"*-es-*": [ { x1: 0.375, y1: 0, z1: 0.375, x2: 0.625, y2: 1.3125, z2: 1, rotateY: 90 }, { x1: 0, y1: 0, z1: 0.375, x2: 0.375, y2: 1.3125, z2: 0.625, rotateY: 90 } ],
+		
+		"*-nes-*": [ { x1: 0.375, y1: 0, z1: 0, x2: 0.625, y2: 1.3125, z2: 1, rotateY: 180 }, { x1: 0, y1: 0, z1: 0.375, x2: 0.375, y2: 1.3125, z2: 0.625, rotateY: 180 } ],
+		"*-new-*": [ { x1: 0.375, y1: 0, z1: 0, x2: 0.625, y2: 1.3125, z2: 1, rotateY: 270 }, { x1: 0, y1: 0, z1: 0.375, x2: 0.375, y2: 1.3125, z2: 0.625, rotateY: 270 } ],
+		"*-nsw-*": [ { x1: 0.375, y1: 0, z1: 0, x2: 0.625, y2: 1.3125, z2: 1, rotateY: 0 }, { x1: 0, y1: 0, z1: 0.375, x2: 0.375, y2: 1.3125, z2: 0.625, rotateY: 0 } ],
+		"*-esw-*": [ { x1: 0.375, y1: 0, z1: 0, x2: 0.625, y2: 1.3125, z2: 1, rotateY: 90 }, { x1: 0, y1: 0, z1: 0.375, x2: 0.375, y2: 1.3125, z2: 0.625, rotateY: 90 } ],
+		
+		"*-nesw-*": [ { x1: 0.375, y1: 0, z1: 0, x2: 0.625, y2: 1.3125, z2: 1 }, { x1: 0, y1: 0, z1: 0.375, x2: 1, y2: 1.3125, z2: 0.625 } ]
+	},
+	materialDensity: 600,
+	tpHandTransform: {
+		translation: { x: -1.5, y: -1, z: -1.2 },
+		rotation: { x: 5, y: -3, z: -96 },
+		scale: 0.37
+	},
+	groundTransform: {
+		translation: { x: 0, y: 0.05, z: 0 },
+		rotation: { x: 90, y: -45, z: 0 },
+		origin: { x: 0.5, y: 0, z: 0.5 },
+		scale: 2.07
+	}
+}

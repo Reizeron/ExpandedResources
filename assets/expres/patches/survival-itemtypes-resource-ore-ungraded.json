@@ -1,0 +1,28 @@
+[
+  {
+    "op": "remove",
+    "path": "/combustiblePropsByType/ore-olivine",
+    "file": "game:itemtypes/resource/ore-ungraded.json",
+    "side": "Server"
+  },
+  {
+    "op": "remove",
+    "path": "/combustiblePropsByType/ore-quartz",
+    "file": "game:itemtypes/resource/ore-ungraded.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/crushingPropsByType/*-phosphorite",
+    "value": {
+      "crushedStack": {
+        "type": "item",
+        "code": "expres:crushed-phosphorite",
+        "stacksize": 1
+      },
+      "hardnessTier": 3
+    },
+    "file": "game:itemtypes/resource/ore-ungraded.json",
+    "side": "Server"
+  }
+]

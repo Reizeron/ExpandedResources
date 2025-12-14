@@ -1,0 +1,14 @@
+[
+  {
+    "op": "remove",
+    "path": "/combustiblePropsByType/*-olivine",
+    "file": "game:itemtypes/resource/crushed/crushed.json",
+    "side": "Server"
+  },
+  {
+    "op": "remove",
+    "path": "/combustiblePropsByType/*-quartz",
+    "file": "game:itemtypes/resource/crushed/crushed.json",
+    "side": "Server"
+  }  
+]

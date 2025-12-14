@@ -1,0 +1,8 @@
+[
+  {
+    "op": "remove",
+    "path": "/combustibleProps",
+    "file": "game:itemtypes/resource/quartz/smokyquartz.json",
+    "side": "Server"
+  }
+]

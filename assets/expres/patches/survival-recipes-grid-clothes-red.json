@@ -1,0 +1,16 @@
+[
+	{
+		"op": "add",
+		"path": "/5/enabled",
+		"value": false,
+		"file": "game:recipes/grid/clothes/red.json",		
+		"side": "Server"
+	},
+	{
+		"op": "add",
+		"path": "/6/enabled",
+		"value": false,
+		"file": "game:recipes/grid/clothes/red.json",		
+		"side": "Server"
+	}  
+]

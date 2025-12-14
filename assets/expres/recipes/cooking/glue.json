@@ -1,0 +1,241 @@
+[
+
+{
+	code: "glueportion-casein-hot",
+	perishableProps: {
+		type: "Harden",
+		freshHours: { avg: 4 },
+		transitionHours: { avg: 0.01 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "game:glueportion-casein-cold" }
+	},
+	shape: { base: "game:block/food/meal/liquid" },
+	ingredients: [
+		{ 
+			code: "curd", 
+			validStacks: [  { type: "item", code: "game:curdledmilkportion" } ],
+			minQuantity: 2,
+			maxQuantity: 2,
+			portionSizeLitres: 1
+		},
+		{
+			code: "alcali", 
+			validStacks: [
+				{ type: "item", code: "game:dilutedboraxportion" },
+				{ type: "item", code: "expres:lyeportion-wood" },
+				{ type: "item", code: "expres:lyeportion-kelp" },
+				{ type: "item", code: "expres:lyeportion-soda" },
+				{ type: "item", code: "expres:lyeportion-potash" }
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			portionSizeLitres: 1
+		}
+	],
+	cooksInto: { type: "Item", code: "game:glueportion-casein-hot", quantity: 100 }
+},
+
+{
+	code: "glueportion-starch-hot",
+	perishableProps: {
+		type: "Harden",
+		freshHours: { avg: 4 },
+		transitionHours: { avg: 0.01 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "game:glueportion-starch-cold" }
+	},
+	shape: { base: "game:block/food/meal/liquid" },
+	ingredients: [
+		{ 
+			code: "water", 
+			validStacks: [ 
+				{ 
+					type: "item", 
+					code: "game:waterportion", 
+					shapeElement: "game:bowl/water"
+				}
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			portionSizeLitres: 1
+		},
+		{ 
+			code: "starch", 
+			validStacks: [  { type: "item", code: "starch" } ],
+			minQuantity: 2,
+			maxQuantity: 2
+		},
+		{
+			code: "alcali", 
+			validStacks: [
+				{ type: "item", code: "game:dilutedboraxportion" },
+				{ type: "item", code: "expres:lyeportion-wood" },
+				{ type: "item", code: "expres:lyeportion-kelp" },
+				{ type: "item", code: "expres:lyeportion-soda" },
+				{ type: "item", code: "expres:lyeportion-potash" }
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			portionSizeLitres: 1
+		}
+	],
+	cooksInto: { type: "Item", code: "game:glueportion-starch-hot", quantity: 100 }
+},
+
+
+
+
+{
+	code: "glueportion-animal-hot-sinew",
+	perishableProps: {
+		type: "Harden",
+		freshHours: { avg: 4 },
+		transitionHours: { avg: 0.01 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "game:glueportion-animal-cold" }
+	},
+	shape: { base: "game:block/food/meal/liquid" },
+	ingredients: [
+		{ 
+			code: "water", 
+			validStacks: [ 
+				{ 
+					type: "item", 
+					code: "game:waterportion", 
+					shapeElement: "game:bowl/water"
+				}
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			portionSizeLitres: 1
+		},
+		{ 
+			code: "sinew", 
+			validStacks: [
+				{ type: "item", code: "expres:fibers-sinew-raw" }
+			],
+			minQuantity: 3,
+			maxQuantity: 3
+		}
+	],
+	cooksInto: { type: "Item", code: "game:glueportion-animal-hot", quantity: 100 }
+},
+
+{
+	code: "glueportion-animal-hot",
+	perishableProps: {
+		type: "Harden",
+		freshHours: { avg: 4 },
+		transitionHours: { avg: 0.01 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "game:glueportion-animal-cold" }
+	},
+	shape: { base: "game:block/food/meal/liquid" },
+	ingredients: [
+		{ 
+			code: "water", 
+			validStacks: [ 
+				{ 
+					type: "item", 
+					code: "game:waterportion", 
+					shapeElement: "game:bowl/water"
+				}
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			portionSizeLitres: 1
+		},
+		{ 
+			code: "bone", 
+			validStacks: [
+				{ type: "item", code: "game:bone" }
+			],
+			minQuantity: 3,
+			maxQuantity: 3
+		}
+	],
+	cooksInto: { type: "Item", code: "game:glueportion-animal-hot", quantity: 100 }
+},
+
+
+{
+	code: "glueportion-animal-hot",
+	perishableProps: {
+		type: "Harden",
+		freshHours: { avg: 4 },
+		transitionHours: { avg: 0.01 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "game:glueportion-animal-cold" }
+	},
+	shape: { base: "game:block/food/meal/liquid" },
+	ingredients: [
+		{ 
+			code: "water", 
+			validStacks: [ 
+				{ 
+					type: "item", 
+					code: "game:waterportion", 
+					shapeElement: "game:bowl/water"
+				}
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			portionSizeLitres: 1
+		},
+		{ 
+			code: "hidesmall", 
+			validStacks: [
+				{ type: "item", code: "game:hide-raw-small" }
+			],
+			minQuantity: 2,
+			maxQuantity: 2
+		}
+	],
+	cooksInto: { type: "Item", code: "game:glueportion-animal-hot", quantity: 100 }
+},
+
+{
+	code: "glueportion-animal-hot",
+	perishableProps: {
+		type: "Harden",
+		freshHours: { avg: 4 },
+		transitionHours: { avg: 0.01 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "game:glueportion-animal-cold" }
+	},
+	shape: { base: "game:block/food/meal/liquid" },
+	ingredients: [
+		{ 
+			code: "water", 
+			validStacks: [ 
+				{ 
+					type: "item", 
+					code: "game:waterportion", 
+					shapeElement: "game:bowl/water"
+				}
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			portionSizeLitres: 2
+		},
+		{ 
+			code: "hidemedium", 
+			validStacks: [
+				{ type: "item", code: "game:hide-raw-medium" }
+			],
+			minQuantity: 2,
+			maxQuantity: 2
+		}
+	],
+	cooksInto: { type: "Item", code: "game:glueportion-animal-hot", quantity: 200 }
+}
+
+
+
+
+
+
+
+
+
+]

@@ -1,0 +1,39 @@
+[
+	{
+		ingredientPattern: "HL",
+		ingredients: {
+			"H": { type: "item", code: "game:hoe-*", isTool: true  },
+			"L": { type: "block", code: "game:log-placed-*-ud", name: "wood", returnedStack: { type: "item", code: "expres:bark-{wood}", quantity: 4 } }
+		},
+		width: 2,
+		height: 1,
+		shapeless: true,
+		output: { type: "block", code: "game:debarkedlog-{wood}-ud" }
+	},
+	
+	{
+		ingredientPattern: "HL",
+		ingredients: {
+			"H": { type: "item", code: "game:hoe-*", isTool: true  },
+			"L": { type: "block", code: "game:logquad-placed-*-ud", name: "wood", returnedStack: { type: "item", code: "expres:bark-{wood}", quantity: 4 } }
+		},
+		width: 2,
+		height: 1,
+		shapeless: true,
+		output: { type: "block", code: "game:logquad-debarked-{wood}-ud" }
+	},
+	
+	{
+		ingredientPattern: "HL",
+		ingredients: {
+			"H": { type: "item", code: "game:hoe-*", isTool: true  },
+			"L": { type: "block", code: "game:logquad-barkedcorner-*-north", name: "wood", returnedStack: { type: "item", code: "expres:bark-{wood}", quantity: 4 } }
+		},
+		width: 2,
+		height: 1,
+		shapeless: true,
+		output: { type: "block", code: "game:logquad-debarkedcorner-{wood}-north" }
+	},
+	
+	
+]

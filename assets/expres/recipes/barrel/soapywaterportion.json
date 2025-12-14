@@ -1,0 +1,42 @@
+[
+
+{
+	code: "soapwater-softsoap",
+	ingredients: [
+		{ type: "item", code: "game:waterportion", litres: 6 },
+		{ type: "item", code: "expres:soap-paste", quantity: 1 }
+	],
+	output: { type: "item", code: "soapywaterportion", litres: 6 }
+},
+
+{
+	code: "soapwater-softsoap-salt",
+	ingredients: [
+		{ type: "item", code: "game:saltwaterportion", litres: 6 },
+		{ type: "item", code: "expres:soap-paste", quantity: 1 }
+	],
+	output: { type: "item", code: "soapywaterportion", litres: 6 }
+},
+
+{
+	code: "soapwater-hardsoap",
+	ingredients: [
+		{ type: "item", code: "game:waterportion", litres: 4 },
+		{ type: "item", code: "expres:soap-brick-regular", quantity: 1 }
+
+	],
+	output: { type: "item", code: "soapywaterportion", litres: 4 }
+},
+
+{
+	code: "soapwater-hardsoap",
+	ingredients: [
+		{ type: "item", code: "game:waterportion", litres: 5 },
+		{ type: "item", code: "expres:soap-brick-fine", quantity: 1 }
+
+	],
+	output: { type: "item", code: "soapywaterportion", litres: 5 }
+},
+
+
+]

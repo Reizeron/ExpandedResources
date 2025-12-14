@@ -1,0 +1,28 @@
+[
+	{
+		ingredientPattern: "LTL,MMM,MMM",
+		recipeGroup: 1,
+		ingredients: {
+			"L": { type: "item", code: "game:leather-normal-plain", quantity: 2 },
+			"M": { type: "item", code: "game:leather-normal-plain", quantity: 3 },
+			"T": { type: "item", code: "expres:thread-sinew", quantity: 1 }
+		},
+		width: 3,
+		height: 3,
+		name: "leather body armor",
+		output: { type: "item", code: "game:armor-body-sewn-leather"  }
+	},
+	{
+		ingredientPattern: "LKL,LTL,K_K",
+		recipeGroup: 1,
+		ingredients: {
+			"K": { type: "item", code: "game:leather-normal-plain", quantity: 1 },
+			"L": { type: "item", code: "game:leather-normal-plain", quantity: 2 },
+			"T": { type: "item", code: "expres:thread-sinew", quantity: 1 }
+		},
+		width: 3,
+		height: 3,
+		name: "leather leg armor",
+		output: { type: "item", code: "game:armor-legs-sewn-leather"  }
+	}
+]

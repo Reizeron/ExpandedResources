@@ -1,0 +1,38 @@
+[
+
+{
+	"file": "game:blocktypes/reed/skep.json",
+	"op": "addmerge",
+	"path": "/variantgroups/0/states/-",
+	"value": "bark"
+},
+{
+	"file": "game:blocktypes/reed/skep.json",
+	"op": "move",
+	"frompath": "/dropsByType/*",
+	"path": "/dropsByType/skep-papyrus-*"
+},
+{
+	"file": "game:blocktypes/reed/skep.json",
+	"op": "addmerge",
+	"path": "/dropsByType",
+	"value": {
+		"skep-bark-*": [
+			{ "type": "item", "code": "expres:fibers-bark-raw", "quantity": { "avg": 6, "var": 8, "dist": "invexp" } },
+			{ "type": "item", "code": "honeycomb", "quantity": { "avg": 3 } }
+		]
+	}
+},
+{
+	"file": "game:blocktypes/reed/skep.json",
+	"op": "addmerge",
+	"path": "/texturesByType",
+	"value": {
+		"skep-bark-*": {
+			"hive": { base: "expres:block/bark/hive-bark" }
+		}
+	}
+}
+
+
+]

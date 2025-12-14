@@ -1,0 +1,19 @@
+[
+
+{
+	"file": "game:blocktypes/wood/woodtyped/log-section.json",
+	"op": "addmerge",
+	"path": "/combustiblePropsByType",
+	"value": {
+		"*-redwood-*": {
+			"meltingPoint": 600,
+			"meltingDuration": 30,
+			"smeltedRatio": 2,
+			"smeltingType": "convert",
+			"smeltedStack": { "type": "item", "code": "expres:ash-wood" },
+			"requiresContainer": "false"
+		}
+	}
+}
+
+]

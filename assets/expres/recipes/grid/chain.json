@@ -1,0 +1,13 @@
+[
+
+{
+	ingredientPattern: "WW	WW",
+	ingredients: {
+		"W": { type: "item", code: "expres:metalwire-*", name: "metal", allowedVariants: ["copper", "tinbronze", "bismuthbronze", "blackbronze", "iron", "gold", "silver", "meteoriciron", "steel"] }
+	},
+	width: 2,
+	height: 2,
+	output: { type: "item", code: "game:metalchain-{metal}"  }
+}
+
+]

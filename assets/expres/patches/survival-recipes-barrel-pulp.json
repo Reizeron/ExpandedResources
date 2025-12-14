@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "path": "/2/ingredients/1/code",
+    "value": "expres:fibers-flax-treated",
+    "file": "game:recipes/barrel/pulp.json",
+    "side": "Server"
+  }
+]

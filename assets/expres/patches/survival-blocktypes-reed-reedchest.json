@@ -1,0 +1,56 @@
+[
+
+{
+	"file": "game:blocktypes/reed/reedchest.json",
+	"op": "addmerge",
+	"path": "/attributes",
+	"value": {
+		"types": ["bark"],
+		"drop": {
+			"bark": "true"
+		},
+		"quantitySlots": {
+			"bark": 8
+		},
+		"dialogTitleLangCode": {
+			"bark": "basketcontents"
+		},
+		"storageType": {
+			"bark": 189
+		},
+		"retrieveOnly": {
+			"bark": "false"
+		},
+		"attachableCategoryCode": {
+			"bark": "basket"
+		},
+		"shape": {
+			"bark": "block/reed/basket-normal"
+		},
+		"creatureContainedShape": {
+			"bark": "block/reed/basket-full"
+		}
+	}
+},
+{
+	"file": "game:blocktypes/reed/reedchest.json",
+	"op": "addmerge",
+	"path": "/creativeinventoryStacksByType/*-east/0/stacks/-",
+	"value": {
+		"type": "block",
+		"code": "stationarybasket-east",
+		"attributes": { "type": "bark" }
+	}
+},
+{
+	"file": "game:blocktypes/reed/reedchest.json",
+	"op": "addmerge",
+	"path": "/textures",
+	"value": {
+		"bark-sidesWE": { "base": "expres:block/bark/basket-normal-westeast" },
+		"bark-sidesSN": { "base": "expres:block/bark/basket-normal-northsouth" },
+		"bark-lid": { "base": "expres:block/bark/basket-normal-lid" }
+	}
+}
+
+]

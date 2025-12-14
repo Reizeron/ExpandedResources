@@ -1,0 +1,23 @@
+[
+
+{
+	code: "curedfishlye",
+	sealHours: 480,
+	ingredients: [
+		{ type: "item", code: "expres:lyeportion-*", name: "type", allowedVariants: ["soda", "potash"], litres: 2, consumeLitres: 2 },
+		{ type: "item", code: "game:fish-raw", quantity: 1 }
+	],
+	output: { type: "item", code: "game:fish-cured", stackSize: 1 }
+},
+
+{
+	code: "curedolivelye",
+	sealHours: 336,
+	ingredients: [
+		{ type: "item", code: "expres:lyeportion-*", name: "type", allowedVariants: ["soda", "potash"], litres: 2, consumeLitres: 2 },
+		{ type: "item", code: "game:vegetable-olive", quantity: 1 }
+	],
+	output: { type: "item", code: "game:pickledvegetable-olive", stackSize: 1 }
+}
+
+]

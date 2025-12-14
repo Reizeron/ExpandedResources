@@ -1,0 +1,389 @@
+[
+
+
+
+{
+	name: "glass batch cloudy",
+	ingredientPattern: "AAA	SSS	SSS",
+	enabled: true,
+	ingredients: {
+		"A": { type: "item", code: "expres:ash-soda", quantity: 1 },
+		"S": { type: "block", code: "game:sand-*", name: "sand", allowedVariants: ["granite", "sandstone"], quantity: 2  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-quartz", quantity: 4  }
+},
+
+{
+	name: "glass batch cloudy",
+	ingredientPattern: "AAA	SSS	SSS",
+	enabled: true,
+	ingredients: {
+		"A": { type: "item", code: "expres:ash-soda", quantity: 1 },
+		"S": { type: "block", code: "game:sand-*", name: "sand", allowedVariants: ["chert"], quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-quartz", quantity: 4  }
+},
+
+{
+	name: "glass batch cloudy",
+	ingredientPattern: "AAA	SSS	SSS",
+	enabled: true,
+	ingredients: {
+		"A": { type: "item", code: "game:potash", quantity: 1 },
+		"S": { type: "block", code: "game:sand-*", name: "sand", allowedVariants: ["granite", "sandstone"], quantity: 2  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-quartz", quantity: 4  }
+},
+{
+	name: "glass batch cloudy",
+	ingredientPattern: "AAA	SSS	SSS",
+	enabled: true,
+	ingredients: {
+		"A": { type: "item", code: "game:potash", quantity: 1 },
+		"S": { type: "block", code: "game:sand-*", name: "sand", allowedVariants: ["chert"], quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-quartz", quantity: 4  }
+},
+
+
+{
+	name: "glass batch",
+	ingredientPattern: "LL_	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:crushed-leadoxide", quantity: 1  },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-plain", quantity: 8  }
+},
+{
+	name: "glass batch green",
+	ingredientPattern: "LLC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:crushed-leadoxide", quantity: 1  },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "game:crushed-chromite", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-green", quantity: 8  }
+},
+{
+	name: "glass batch blue",
+	ingredientPattern: "LLC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:crushed-leadoxide", quantity: 1  },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "expres:crushed-nativecopper", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-blue", quantity: 8  }
+},
+{
+	name: "glass batch violet",
+	ingredientPattern: "LLC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:crushed-leadoxide", quantity: 1  },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "expres:crushed-rhodochrosite", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-violet", quantity: 8  }
+},
+{
+	name: "glass batch red",
+	ingredientPattern: "LLC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:crushed-leadoxide", quantity: 1  },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "expres:crushed-nativegold", quantity: 2  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-red", quantity: 8  }
+},
+{
+	name: "glass batch pink",
+	ingredientPattern: "LLC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:crushed-leadoxide", quantity: 1  },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "expres:crushed-nativegold", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-pink", quantity: 8  }
+},
+{
+	name: "glass batch yellow",
+	ingredientPattern: "LLC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:crushed-leadoxide", quantity: 1  },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "game:powder-sulfur", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-yellow", quantity: 8  }
+},
+{
+	name: "glass batch brown",
+	ingredientPattern: "LLC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:crushed-leadoxide", quantity: 1  },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "expres:crushed-pentlandite", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-brown", quantity: 8  }
+},
+
+
+
+{
+	name: "glass batch",
+	ingredientPattern: "LA_	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:lime", quantity: 1  },
+		"A": { type: "item", code: "expres:ash-soda", quantity: 1 },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-plain", quantity: 8  }
+},
+{
+	name: "glass batch green",
+	ingredientPattern: "LAC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:lime", quantity: 1  },
+		"A": { type: "item", code: "expres:ash-soda", quantity: 1 },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "game:crushed-chromite", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-green", quantity: 8  }
+},
+{
+	name: "glass batch blue",
+	ingredientPattern: "LAC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:lime", quantity: 1  },
+		"A": { type: "item", code: "expres:ash-soda", quantity: 1 },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "expres:crushed-nativecopper", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-blue", quantity: 8  }
+},
+{
+	name: "glass batch violet",
+	ingredientPattern: "LAC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:lime", quantity: 1  },
+		"A": { type: "item", code: "expres:ash-soda", quantity: 1 },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "expres:crushed-rhodochrosite", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-violet", quantity: 8  }
+},
+{
+	name: "glass batch red",
+	ingredientPattern: "LAC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:lime", quantity: 1  },
+		"A": { type: "item", code: "expres:ash-soda", quantity: 1 },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "expres:crushed-nativegold", quantity: 2  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-red", quantity: 8  }
+},
+{
+	name: "glass batch pink",
+	ingredientPattern: "LAC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:lime", quantity: 1  },
+		"A": { type: "item", code: "expres:ash-soda", quantity: 1 },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "expres:crushed-nativegold", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-pink", quantity: 8  }
+},
+{
+	name: "glass batch yellow",
+	ingredientPattern: "LAC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:lime", quantity: 1  },
+		"A": { type: "item", code: "expres:ash-soda", quantity: 1 },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "game:powder-sulfur", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-yellow", quantity: 8  }
+},
+{
+	name: "glass batch brown",
+	ingredientPattern: "LAC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:lime", quantity: 1  },
+		"A": { type: "item", code: "expres:ash-soda", quantity: 1 },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "expres:crushed-pentlandite", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-brown", quantity: 8  }
+},
+
+
+
+{
+	name: "glass batch",
+	ingredientPattern: "LA_	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:lime", quantity: 1  },
+		"A": { type: "item", code: "game:potash", quantity: 1 },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-plain", quantity: 8  }
+},
+{
+	name: "glass batch green",
+	ingredientPattern: "LAC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:lime", quantity: 1  },
+		"A": { type: "item", code: "game:potash", quantity: 1 },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "game:crushed-chromite", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-green", quantity: 8  }
+},
+{
+	name: "glass batch blue",
+	ingredientPattern: "LAC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:lime", quantity: 1  },
+		"A": { type: "item", code: "game:potash", quantity: 1 },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "expres:crushed-nativecopper", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-blue", quantity: 8  }
+},
+{
+	name: "glass batch violet",
+	ingredientPattern: "LAC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:lime", quantity: 1  },
+		"A": { type: "item", code: "game:potash", quantity: 1 },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "expres:crushed-rhodochrosite", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-violet", quantity: 8  }
+},
+{
+	name: "glass batch red",
+	ingredientPattern: "LAC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:lime", quantity: 1  },
+		"A": { type: "item", code: "game:potash", quantity: 1 },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "expres:crushed-nativegold", quantity: 2  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-red", quantity: 8  }
+},
+{
+	name: "glass batch pink",
+	ingredientPattern: "LAC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:lime", quantity: 1  },
+		"A": { type: "item", code: "game:potash", quantity: 1 },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "expres:crushed-nativegold", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-pink", quantity: 8  }
+},
+{
+	name: "glass batch yellow",
+	ingredientPattern: "LAC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:lime", quantity: 1  },
+		"A": { type: "item", code: "game:potash", quantity: 1 },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "game:powder-sulfur", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-yellow", quantity: 8  }
+},
+{
+	name: "glass batch brown",
+	ingredientPattern: "LAC	QQQ	QQQ",
+	enabled: true,
+	ingredients: {
+		"L": { type: "item", code: "game:lime", quantity: 1  },
+		"A": { type: "item", code: "game:potash", quantity: 1 },
+		"Q": { type: "item", code: "game:crushed-quartz", quantity: 1  },
+		"C": { type: "item", code: "expres:crushed-pentlandite", quantity: 1  }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "expres:glassbatch-brown", quantity: 8  }
+}
+
+]

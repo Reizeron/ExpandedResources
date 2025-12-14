@@ -1,0 +1,44 @@
+[
+  {
+    "op": "remove",
+    "path": "/drops",
+    "file": "game:blocktypes/plant/aquatic/columnar-random.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/combustiblePropsByType",
+    "value": {
+      "*-kelp-*": {
+        "meltingPoint": 600,
+        "meltingDuration": 30,
+        "smeltingType": "convert",
+        "smeltedStack": {
+          "type": "item",
+          "code": "expres:ash-kelp",
+          "stacksize": 2
+        },
+		"requiresContainer": "false"
+      }
+    },
+    "file": "game:blocktypes/plant/aquatic/columnar-random.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/dropsByType",
+    "value": {
+      "*-kelp-*": [
+        {
+          "type": "block",
+          "code": "aquatic-kelp-section",
+          "quantity": {
+            "avg": 1
+          }
+        }
+      ]
+    },
+    "file": "game:blocktypes/plant/aquatic/columnar-random.json",
+    "side": "Server"
+  }
+]

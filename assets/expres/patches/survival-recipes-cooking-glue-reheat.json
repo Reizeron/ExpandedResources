@@ -1,0 +1,9 @@
+[
+  {
+    "op": "replace",
+    "path": "/ingredients/0/portionSizeLitres",
+    "value": 1,
+    "file": "game:recipes/cooking/glue-reheat.json",
+    "side": "Server"
+  }
+]

@@ -1,0 +1,35 @@
+{
+	code: "soap-paste",
+	maxstacksize: 32,
+	behaviors: [
+		{ name: "GroundStorable", properties: { layout: 'Messy12', collisionBox: { x1: 0, y1: 0, z1: 0, x2: 1, y2: 0.125, z2: 1 } } }
+	],
+	attributes: {
+		inContainerTexture: { base: "game:block/liquid/weaktannin" },
+		dissolveInWater: true
+	},
+	shape: { base: "expres:item/resource/soap-paste" },
+	textures: { "material": { base: "expres:item/resource/soap-paste" } },
+	creativeinventory: { "general": ["*"], "items": ["*"] },
+	heldTpIdleAnimation: "holdbothhands",
+	materialDensity: 500,
+	guiTransform: {
+		rotation: { x: 142, y: 9, z: 1 },
+		origin: { x: 0.5, y: 0.2, z: 0.5 },
+		scale: 3
+	},
+	fpHandTransform: {
+		translation: { x: 0, y: -0.1, z: 0 },
+		rotation: { x: 6, y: 50, z: 20 }
+	},
+	tpHandTransform: {
+		translation: { x: -1.9, y: -1.6, z: -1.2 },
+		rotation: { x: -25, y: 15, z: -92 }
+	},
+	groundTransform: {
+		translation: { x: 0, y: 0.17, z: 0 },
+		rotation: { x: -1, y: 0, z: 0 },
+		origin: { x: 0.5, y: 0.5, z: 0.5 },
+		scale: 1.65
+	}
+}

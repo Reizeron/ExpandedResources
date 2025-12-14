@@ -1,0 +1,59 @@
+[
+
+{
+	code: "lyewood",
+	sealHours: 24,
+	ingredients: [
+		{ type: "item", code: "game:waterportion", litres: 1 },
+		{ type: "item", code: "expres:ash-wood", quantity: 2 }
+	],
+	output: { type: "item", code: "expres:lyeportion-wood", litres: 1 }
+},
+
+{
+	code: "lyekelp",
+	sealHours: 24,
+	ingredients: [
+		{ type: "item", code: "game:waterportion", litres: 1 },
+		{ type: "item", code: "expres:ash-kelp", quantity: 2 }
+	],
+	output: { type: "item", code: "expres:lyeportion-kelp", litres: 1 }
+},
+
+{
+	code: "lyewoodpotash",
+	ingredients: [
+		{ type: "item", code: "game:waterportion", litres: 1 },
+		{ type: "item", code: "game:potash", quantity: 1 }
+	],
+	output: { type: "item", code: "expres:lyeportion-wood", litres: 1 }
+},
+
+{
+	code: "lyekelpsoda",
+	ingredients: [
+		{ type: "item", code: "game:waterportion", litres: 1 },
+		{ type: "item", code: "expres:ash-soda", quantity: 1 }
+	],
+	output: { type: "item", code: "expres:lyeportion-kelp", litres: 1 }
+},
+
+{
+	code: "lyepotash",
+	ingredients: [
+		{ type: "item", code: "game:waterportion", litres: 5 },
+		{ type: "item", code: "expres:caustic-potash", quantity: 2 }
+	],
+	output: { type: "item", code: "expres:lyeportion-potash", litres: 5 }
+},
+
+{
+	code: "lyesoda",
+	ingredients: [
+		{ type: "item", code: "game:waterportion", litres: 5 },
+		{ type: "item", code: "expres:caustic-soda", quantity: 2 }
+	],
+	output: { type: "item", code: "expres:lyeportion-soda", litres: 5 }
+}
+
+]

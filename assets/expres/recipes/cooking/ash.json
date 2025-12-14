@@ -1,0 +1,195 @@
+[
+
+{
+	code: "potash",
+	perishableProps: {
+		type: "None",
+		freshHours: { avg: 36 },
+		transitionHours: { avg: 36 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "game:potash" }
+	},
+	shape: { base: "game:block/food/meal/liquid" },
+	ingredients: [
+		{ 
+			code: "woodlye", 
+			validStacks: [ 
+				{ 
+					type: "item", 
+					code: "expres:lyeportion-wood", 
+					shapeElement: "game:bowl/water"
+				}
+			],
+			minQuantity: 4,
+			maxQuantity: 4,
+			portionSizeLitres: 1
+		}
+	],
+	cooksInto: { type: "Item", code: "game:potash", quantity: 4 }
+},
+
+{
+	code: "sodaash",
+	perishableProps: {
+		type: "None",
+		freshHours: { avg: 36 },
+		transitionHours: { avg: 36 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "expres:ash-soda" }
+	},
+	shape: { base: "game:block/food/meal/liquid" },
+	ingredients: [
+		{ 
+			code: "kelplye", 
+			validStacks: [ 
+				{ 
+					type: "item", 
+					code: "expres:lyeportion-kelp", 
+					shapeElement: "game:bowl/water"
+				}
+			],
+			minQuantity: 4,
+			maxQuantity: 4,
+			portionSizeLitres: 1
+		}
+	],
+	cooksInto: { type: "Item", code: "expres:ash-soda", quantity: 4 }
+},
+
+
+
+{
+	code: "sodacaustic",
+	perishableProps: {
+		type: "None",
+		freshHours: { avg: 36 },
+		transitionHours: { avg: 36 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "expres:caustic-soda" }
+	},
+	shape: { base: "game:block/food/meal/liquid" },
+	ingredients: [
+		{ 
+			code: "slakedlime", 
+			validStacks: [ 
+				{ 
+					type: "item", 
+					code: "game:slakedlimeportion", 
+					shapeElement: "game:bowl/water"
+				}
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			portionSizeLitres: 1
+		},
+		{ 
+			code: "ashsoda", 
+			validStacks: [ 
+				{ 
+					type: "item", 
+					code: "expres:ash-soda"
+				}
+			],
+			minQuantity: 1,
+			maxQuantity: 1
+		}
+	],
+	cooksInto: { type: "Item", code: "expres:caustic-soda", quantity: 2 }
+},
+
+{
+	code: "potashcaustic",
+	perishableProps: {
+		type: "None",
+		freshHours: { avg: 36 },
+		transitionHours: { avg: 36 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "expres:caustic-potash" }
+	},
+	shape: { base: "game:block/food/meal/liquid" },
+	ingredients: [
+		{ 
+			code: "slakedlime", 
+			validStacks: [ 
+				{ 
+					type: "item", 
+					code: "game:slakedlimeportion", 
+					shapeElement: "game:bowl/water"
+				}
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			portionSizeLitres: 1
+		},
+		{ 
+			code: "potash", 
+			validStacks: [ 
+				{ 
+					type: "item", 
+					code: "game:potash"
+				}
+			],
+			minQuantity: 1,
+			maxQuantity: 1
+		}
+	],
+	cooksInto: { type: "Item", code: "expres:caustic-potash", quantity: 2 }
+},
+
+{
+	code: "sodacausticfromlye",
+	perishableProps: {
+		type: "None",
+		freshHours: { avg: 36 },
+		transitionHours: { avg: 36 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "expres:caustic-soda" }
+	},
+	shape: { base: "game:block/food/meal/liquid" },
+	ingredients: [
+		{ 
+			code: "slakedlime", 
+			validStacks: [ 
+				{ 
+					type: "item", 
+					code: "expres:lyeportion-soda", 
+					shapeElement: "game:bowl/water"
+				}
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			portionSizeLitres: 5
+		}
+	],
+	cooksInto: { type: "Item", code: "expres:caustic-soda", quantity: 2 }
+},
+
+{
+	code: "potashcausticfromlye",
+	perishableProps: {
+		type: "None",
+		freshHours: { avg: 36 },
+		transitionHours: { avg: 36 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "expres:caustic-potash" }
+	},
+	shape: { base: "game:block/food/meal/liquid" },
+	ingredients: [
+		{ 
+			code: "lye", 
+			validStacks: [ 
+				{ 
+					type: "item", 
+					code: "expres:lyeportion-potash", 
+					shapeElement: "game:bowl/water"
+				}
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			portionSizeLitres: 5
+		}
+	],
+	cooksInto: { type: "Item", code: "expres:caustic-potash", quantity: 2 }
+}
+
+]

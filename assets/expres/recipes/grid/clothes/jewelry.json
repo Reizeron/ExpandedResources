@@ -1,0 +1,49 @@
+[
+
+
+{
+	ingredientPattern: "B_B	GBG",
+	ingredients: {
+		"G": { type: "item", code: "expres:glasslump-plain" },
+		"B": { type: "item", code: "expres:metalwire-brass" }
+	},
+	width: 3,
+	height: 2,
+	output: { type: "item", code: "game:clothes-face-glasses"  }
+},
+
+{
+	ingredientPattern: "B_B	GBG",
+	ingredients: {
+		"G": { type: "item", code: "game:clearquartz" },
+		"B": { type: "item", code: "expres:metalwire-brass" }
+	},
+	width: 3,
+	height: 2,
+	output: { type: "item", code: "game:clothes-face-glasses"  }
+},
+
+{
+	ingredientPattern: "_B_	B_B	_G_",
+	ingredients: {
+		"B": { type: "item", code: "expres:metalwire-gold" },
+		"G": { type: "item", code: "expres:glasslump-red" }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "game:clothes-neck-golden-necklace"  }
+},
+
+{
+	ingredientPattern: "_B_	G_B	_B_",
+	ingredients: {
+		"B": { type: "item", code: "expres:metalwire-silver" },
+		"G": { type: "item", code: "expres:glasslump-blue" }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "game:clothes-arm-silver-chain"  }
+}
+
+
+]

@@ -1,0 +1,18 @@
+[
+
+{
+	"file": "game:itemtypes/wearable/bag/handbasket.json",
+	"op": "addmerge",
+	"path": "/variantgroups/1/states/-",
+	"value": "bark"
+},
+{
+	"file": "game:itemtypes/wearable/bag/handbasket.json",
+	"op": "addmerge",
+	"path": "/texturesByType",
+	"value": {
+		"*-bark": { "basket": { "base": "expres:item/bag/basket-{material}" } }
+	}
+}
+
+]

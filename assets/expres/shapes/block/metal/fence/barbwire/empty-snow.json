@@ -1,0 +1,49 @@
+{
+	"editor": {
+		"collapsedPaths": "Root/_wire_e_3,Root/_wire_w_1,Root/_wire_e_2,Root/_wire_w_3,Root/_wire_w_2,Root/_wire_n_2,Root/_wire_n_1,Root/_wire_n_3,Root/_wire_s_1,Root/_wire_e_1,Root/_wire_s_3,Root/_wire_s_2",
+		"allAngles": false,
+		"entityTextureMode": false
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+		"pole": [32,32],
+		"snow": [32,32],
+		"wire": [32,32]
+	},
+	"textures": {
+		"snowcover": "block/liquid/snow/normal1",
+		"pole": "block/wood/oak"
+	},
+	"elements": [
+		{
+			"name": "_pole",
+			"from": [ 7.0, 0.0, 7.0 ],
+			"to": [ 9.0, 16.0, 9.0 ],
+			"rotationOrigin": [ 8.0, 0.0, 8.0 ],
+			"rotationY": 135.0,
+			"faces": {
+				"north": { "texture": "#pole", "uv": [ 11.0, 0.0, 15.0, 32.0 ], "autoUv": false },
+				"east": { "texture": "#pole", "uv": [ 15.0, 0.0, 19.0, 32.0 ], "autoUv": false },
+				"south": { "texture": "#pole", "uv": [ 19.0, 0.0, 23.0, 32.0 ], "autoUv": false },
+				"west": { "texture": "#pole", "uv": [ 23.0, 0.0, 27.0, 32.0 ], "autoUv": false },
+				"up": { "texture": "#pole", "uv": [ 15.0, 1.0, 19.0, 5.0 ], "autoUv": false },
+				"down": { "texture": "#pole", "uv": [ 22.0, 5.0, 18.0, 1.0 ], "rotation": 180, "autoUv": false }
+			}
+		},
+		{
+			"name": "_snow_pole",
+			"from": [ 7.0, 16.0, 7.0 ],
+			"to": [ 9.0, 17.0, 9.0 ],
+			"rotationOrigin": [ 8.0, 16.0, 8.0 ],
+			"rotationY": -135.0,
+			"faces": {
+				"north": { "texture": "#snowcover", "uv": [ 5.0, 30.0, 9.0, 32.0 ], "autoUv": false },
+				"east": { "texture": "#snowcover", "uv": [ 11.0, 30.0, 15.0, 32.0 ], "autoUv": false },
+				"south": { "texture": "#snowcover", "uv": [ 17.0, 30.0, 21.0, 32.0 ], "autoUv": false },
+				"west": { "texture": "#snowcover", "uv": [ 23.0, 30.0, 27.0, 32.0 ], "autoUv": false },
+				"up": { "texture": "#snowcover", "uv": [ 15.0, 1.0, 19.0, 5.0 ], "autoUv": false },
+				"down": { "texture": "#snowcover", "uv": [ 22.0, 5.0, 18.0, 1.0 ], "rotation": 180, "autoUv": false }
+			}
+		}
+	]}

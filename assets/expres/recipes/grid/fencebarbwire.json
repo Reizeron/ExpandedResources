@@ -1,0 +1,28 @@
+[
+
+{
+	ingredientPattern: "WPW	_P_",
+	ingredients: {
+		"P": { type: "item", code: "game:*", name: "pole", allowedVariants: ["stick", "firewood", "agedfirewood"], quantity: 2 },
+		"W": { type: "item", code: "expres:metalwire-*", name: "metal", allowedVariants: ["iron", "meteoriciron"] }
+	},
+	width: 3,
+	height: 2,
+	recipeGroup: 1,
+	output: { type: "block", code: "expres:fencebarbwire-ew-free", quantity: 32  }
+},
+
+{
+	ingredientPattern: "WPW	_P_",
+	ingredients: {
+		"P": { type: "item", code: "game:*", name: "pole", allowedVariants: ["stick", "firewood", "agedfirewood"], quantity: 4 },
+		"W": { type: "item", code: "expres:metalwire-*", name: "metal", allowedVariants: ["steel"] }
+	},
+	width: 3,
+	height: 2,
+	recipeGroup: 2,
+	output: { type: "block", code: "expres:fencebarbwire-ew-free", quantity: 64  }
+}
+
+
+]

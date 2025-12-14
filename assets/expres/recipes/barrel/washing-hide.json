@@ -1,0 +1,63 @@
+[
+	{
+		code: "rawhidesmall",
+		sealHours: 4,
+		ingredients: [
+			{ type: "item", code: "expres:soapywaterportion", litres: 2, consumeLitres: 2 },
+			{ type: "item", code: "game:hide-oiled-small", quantity: 1 }
+		],
+		output: { type: "item", code: "game:hide-raw-small", stackSize: 1 }
+	},
+	
+	{
+		code: "rawhidemedium",
+		sealHours: 4,
+		ingredients: [
+			{ type: "item", code: "expres:soapywaterportion", litres: 4, consumeLitres: 4 },
+			{ type: "item", code: "game:hide-oiled-medium", quantity: 1 }
+		],
+		output: { type: "item", code: "game:hide-raw-medium", stackSize: 1 }
+	},
+	
+	{
+		code: "rawhidelarge",
+		sealHours: 4,
+		ingredients: [
+			{ type: "item", code: "expres:soapywaterportion", litres: 8, consumeLitres: 8 },
+			{ type: "item", code: "game:hide-oiled-large", quantity: 1 }
+		],
+		output: { type: "item", code: "game:hide-raw-large", stackSize: 1 }
+	},
+	
+	{
+		code: "rawhidehuge",
+		sealHours: 4,
+		ingredients: [
+			{ type: "item", code: "expres:soapywaterportion", litres: 6, consumeLitres: 6 },
+			{ type: "item", code: "game:hide-oiled-huge", quantity: 1 }
+		],
+		output: { type: "item", code: "game:hide-raw-huge", stackSize: 1 }
+	},
+	
+	
+	
+	{
+		code: "rawhidebearlarge",
+		sealHours: 4,
+		ingredients: [
+			{ type: "item", code: "expres:soapywaterportion", litres: 8, consumeLitres: 8 },
+			{ type: "item", code: "game:hide-oiled-bear-*-complete", name: "species", quantity: 1, allowedVariants: ["panda", "sun"] }
+		],
+		output: { type: "item", code: "game:hide-raw-bear-{species}-complete" }
+	},
+	{
+		code: "rawhidebearhuge",
+		sealHours: 4,
+		ingredients: [
+			{ type: "item", code: "expres:soapywaterportion", litres: 16, consumeLitres: 16 },
+			{ type: "item", code: "game:hide-oiled-bear-*-complete", name: "species", quantity: 1, allowedVariants: ["black", "brown", "polar"] },
+		],
+		output: { type: "item", code: "game:hide-raw-bear-{species}-complete" }
+	}
+	
+]

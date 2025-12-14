@@ -1,0 +1,12 @@
+[
+	{
+		code: "clothplain",
+		sealHours: 24,
+		ingredients: [
+			{ type: "item", code: "expres:soapywaterportion", litres: 5, consumeLitres: 5 },
+			{ type: "item", code: "game:cloth-*", name: "color", allowedVariants: ["blue", "red", "yellow", "green", "purple", "pink", "orange", "brown", "gray", "black", "white"] , quantity: 1 }
+		],
+		output: { type: "item", code: "game:cloth-plain", stackSize: 1 }
+	}
+	
+]

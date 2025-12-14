@@ -1,0 +1,11 @@
+{
+		ingredientPattern: "BS",
+		ingredients: {
+			"B": { type: "block", code: "game:stationarybasket-east", attributes: { type: "bark" } },
+			"S": { type: "item", code: "game:stick" }
+		},
+		name: "basket",
+		width: 2,
+		height: 1,
+		output: { type: "block", code: "game:baskettrap-bark"  }
+}

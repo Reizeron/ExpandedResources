@@ -1,0 +1,10 @@
+{
+  "Type": "Code",
+  "Name": "Expanded Resources",
+  "Version": "1.2.1",
+  "Description": "Adds new resources and recipes.",
+  "ModID": "expres",
+  "Authors": [
+    "Reizeron"
+  ]
+}

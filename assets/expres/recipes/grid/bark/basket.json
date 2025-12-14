@@ -1,0 +1,12 @@
+[
+	{
+		ingredientPattern: "L_L	LLL",
+		ingredients: {
+			"L": { type: "item", code: "expres:fibers-bark-raw",  quantity: 2 }
+		},
+		name: "basket",
+		width: 3,
+		height: 2,
+		output: { type: "item", code: "game:basket-normal-bark"  }
+	}
+]

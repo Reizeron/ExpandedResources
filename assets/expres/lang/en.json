@@ -1,0 +1,260 @@
+{
+	"expres:item-starch":                           "Starch",   
+	
+	"expres:item-oil-lard":                         "Rendered fat",
+	"expres:item-oil-ghee":                         "Clarified butter",
+	
+	"expres:item-oil-flax":                         "Linseed oil",
+	"expres:item-oil-sunflower":                    "Sunflower oil",
+	"expres:item-oil-olive":                        "Olive oil",
+	"expres:item-oil-soybean":                      "Soybean oil",
+	"expres:item-oil-peanut":                       "Peanut oil",
+	"expres:item-oil-rice":                         "Rice bran oil",
+	"expres:item-oil-walnut":                       "Walnut oil",
+	
+	"expres:incontainer-item-oil-lard":             "Rendered fat",
+	"expres:incontainer-item-oil-ghee":             "Clarified butter",
+	
+	"expres:incontainer-item-oil-flax":             "Linseed oil",
+	"expres:incontainer-item-oil-sunflower":        "Sunflower oil",
+	"expres:incontainer-item-oil-olive":            "Olive oil",
+	"expres:incontainer-item-oil-soybean":          "Soybean oil",
+	"expres:incontainer-item-oil-peanut":           "Peanut oil",
+	"expres:incontainer-item-oil-rice":             "Rice bran oil",
+	"expres:incontainer-item-oil-walnut":           "Walnut oil",
+	
+	"expres:item-pressedmash-rice*":                "Rice bran mash",
+	"expres:item-pressedmash-flax*":                "Flaxseed mash",
+	"expres:item-pressedmash-sunflower*":           "Sunflower mash",
+	"expres:item-pressedmash-olive*":               "Olive mash",
+	"expres:item-pressedmash-soybean*":             "Soybean mash",
+	"expres:item-pressedmash-peanut*":              "Peanut mash",
+	"expres:item-pressedmash-walnut*":              "Walnut mash",
+
+	   "expres:itemdesc-pressedmash-rice":          "Crudely pressed grain. Not too appetizing looking, but some animals might still eat this.",
+	   "expres:itemdesc-pressedmash-flax":          "Crudely pressed grain. Not too appetizing looking, but some animals might still eat this.",   
+	   "expres:itemdesc-pressedmash-sunflower":     "Crudely pressed seed. Not too appetizing looking, but some animals might still eat this.",
+	   "expres:itemdesc-pressedmash-olive":         "Crudely pressed fruit. Not too appetizing looking, but some animals might still eat this.",
+	   "expres:itemdesc-pressedmash-soybean":       "Crudely pressed beans. Not too appetizing looking, but some animals might still eat this.",   
+	   "expres:itemdesc-pressedmash-peanut":        "Crudely pressed beans. Not too appetizing looking, but some animals might still eat this.",
+	   "expres:itemdesc-pressedmash-walnut":        "Crudely pressed nuts. Not too appetizing looking, but some animals might still eat this.",
+	
+	"expres:item-ash-wood":                         "Wood ash",
+	   "expres:itemdesc-ash-wood":                  "Burned remains of wood, rich in minerals.",
+	
+	"expres:item-ash-kelp":                         "Kelp ash",
+	   "expres:itemdesc-ash-kelp":                  "Burned remains of seaweed, rich in minerals.",   
+	
+	"expres:item-lyeportion-kelp":                  "Soda lye",
+	"expres:incontainer-item-lyeportion-kelp":      "Soda lye",
+	   "expres:itemdesc-lyeportion-kelp":           "Weak alcaline solution. Good for preparing hides or making hard soap.",
+	
+	"expres:item-lyeportion-wood":                  "Potash lye",
+	"expres:incontainer-item-lyeportion-wood":      "Potash lye",
+	   "expres:itemdesc-lyeportion-wood":           "Weak alcaline solution. Good for preparing hides or making soft soap.",
+	
+	"expres:item-ash-soda":                         "Soda ash",
+	
+	"expres:item-caustic-potash":                   "Caustic potash",
+	   "expres:itemdesc-caustic-potash":            "Strong alcaline powder.",
+	
+	"expres:item-caustic-soda":                     "Caustic soda",
+	   "expres:itemdesc-caustic-soda":              "Strong alcaline powder.",   
+	
+	
+	"expres:item-lyeportion-soda":                  "Caustic soda lye",
+	"expres:incontainer-item-lyeportion-soda":      "Caustic soda lye",
+	   "expres:itemdesc-lyeportion-soda":           "Strong alcaline solution. Great for preparing hides or making hard soap.",
+	
+	"expres:item-lyeportion-potash":                "Caustic potash lye",
+	"expres:incontainer-item-lyeportion-potash":    "Caustic potash lye",
+	   "expres:itemdesc-lyeportion-potash":         "Strong alcaline solution. Great for preparing hides or making soft soap.",
+	
+	"expres:item-soap-brick":                       "Soap brick",
+	"expres:item-soap-brick-regular":               "Soap brick",
+	"expres:item-soap-brick-fine":                  "Fine soap brick",
+	"expres:item-soap-paste":                       "Soft soap",
+	
+	"expres:item-soapywaterportion":                "Soapy water",
+	"expres:incontainer-item-soapywaterportion":    "Soapy water",
+	
+	
+	"game:item-glueportion-animal-hot":             "Animal glue",
+	"game:item-glueportion-animal-cold":            "Hardened animal glue",
+	"game:incontainer-item-glueportion-animal-hot": "Animal glue",
+	"game:incontainer-item-glueportion-animal-cold":"Hardened animal glue",
+	
+	"game:item-glueportion-starch-hot":             "Starch glue",
+	"game:item-glueportion-starch-cold":            "Hardened starch glue",
+	"game:incontainer-item-glueportion-starch-hot": "Starch glue",
+	"game:incontainer-item-glueportion-starch-cold":"Hardened starch glue",
+	
+	"game:item-glueportion-casein-hot":             "Casein glue",
+	"game:item-glueportion-casein-cold":            "Hardened casein glue",
+	"game:incontainer-item-glueportion-casein-hot": "Casein glue",
+	"game:incontainer-item-glueportion-casein-cold":"Hardened casein glue",
+	
+	   "expres:itemdesc-glueportion-*-hot":         "Use this on clutter to repair it",
+	   "expres:itemdesc-glueportion-*-cold":        "<font color=\"burlywood\">Useless, until the pot is re-heated to make fresh glue</font>",
+	
+	"game:item-glueportion-pitch-cold":             "Hardened pitch glue",
+	"game:incontainer-item-glueportion-pitch-cold": "Hardened pitch glue",
+	
+	
+	"expres:item-grease":                           "Grease",
+	   "expres:itemdesc-grease":                    "Great for lubricating machinery.",
+	
+	"expres:itemdesc-powder-sylvite":               "Great for plants. Permanently increase farmland max. K fertility by 15%.",
+	
+	"game:item-handbooktext-ore-sylvite":           "Use a <a href=\"handbooksearch://quern\">quern</a> to grind sylvite into powder.",
+	
+	"game:itemdesc-potash":                         "Great for plants.",   
+	
+	"expres:item-glassbatch-plain":                 "Glass batch (clear)",
+	"expres:item-glassbatch-green":                 "Glass batch (green)",
+	"expres:item-glassbatch-blue":                  "Glass batch (blue)",
+	"expres:item-glassbatch-violet":                "Glass batch (violet)",
+	"expres:item-glassbatch-red":                   "Glass batch (red)",
+	"expres:item-glassbatch-yellow":                "Glass batch (yellow)",
+	"expres:item-glassbatch-brown":                 "Glass batch (brown)",
+	"expres:item-glassbatch-pink":                  "Glass batch (pink)",
+	"expres:item-glassbatch-smoky":                 "Glass batch (smoky)",
+	"expres:item-glassbatch-quartz":                "Glass batch (cloudy)",
+	
+		"expres:item-handbooktitle-expres:glassbatch-*":   "How to make glass:",
+		"expres:item-handbooktext-expres:glassbatch-*":    "<a href=\"handbook://craftinginfo-smelting\">Smelting</a> glass requires temperatures too high for regular fuels. Use a <a href=\"handbook://block-bloomerybase-north\">bloomery</a> to smelt glass batches into glass.",
+	
+	"expres:item-glasslump-plain" :                 "Glass lump (clear)",
+	"expres:item-glasslump-green":                  "Glass lump (green)",
+	"expres:item-glasslump-blue":                   "Glass lump (blue)",
+	"expres:item-glasslump-violet":                 "Glass lump (violet)",
+	"expres:item-glasslump-red":                    "Glass lump (red)",
+	"expres:item-glasslump-yellow":                 "Glass lump (yellow)",
+	"expres:item-glasslump-brown":                  "Glass lump (brown)",
+	"expres:item-glasslump-pink":                   "Glass lump (pink)",
+	"expres:item-glasslump-smoky":                  "Glass lump (smoky)",
+	"expres:item-glasslump-quartz":                 "Glass lump (cloudy)",
+	
+	
+	"game:block-glass-plain":                       "Clear glass",
+	"game:block-glass-quartz":                      "Cloudy glass",
+	"game:block-glassslab-plain-*":                 "Clear glass slab",
+	"game:block-glassslab-quartz-*":                "Cloudy glass slab",
+	"game:glass-plain":                             "Clear",
+	"game:glass-quartz":                            "Cloudy",   
+	
+
+	"expres:block-windowpane-quartz-aged-*":        "Leaded cloudy glass pane (Aged)",
+	"expres:block-windowpane-quartz-birch-*":       "Leaded cloudy glass pane (Birch)",
+	"expres:block-windowpane-quartz-oak-*":         "Leaded cloudy glass pane (Oak)",
+	"expres:block-windowpane-quartz-maple-*":       "Leaded cloudy glass pane (Maple)",
+	"expres:block-windowpane-quartz-pine-*":        "Leaded cloudy glass pane (Pine)",
+	"expres:block-windowpane-quartz-acacia-*":      "Leaded cloudy glass pane (Acacia)",
+	"expres:block-windowpane-quartz-kapok-*":       "Leaded cloudy glass pane (Kapok)",
+	"expres:block-windowpane-quartz-baldcypress-*": "Leaded cloudy glass pane (Bald cypress)",
+	"expres:block-windowpane-quartz-larch-*":       "Leaded cloudy glass pane (Larch)",
+	"expres:block-windowpane-quartz-redwood-*":     "Leaded cloudy glass pane (Redwood)",
+	"expres:block-windowpane-quartz-ebony-*":       "Leaded cloudy glass pane (Ebony)",
+	"expres:block-windowpane-quartz-walnut-*":      "Leaded cloudy glass pane (Walnut)",
+	"expres:block-windowpane-quartz-purpleheart-*": "Leaded cloudy glass pane (Purpleheart)",   
+
+	"expres:block-paperpane-aged-*":                "Oiled paper pane (Aged)",
+	"expres:block-paperpane-birch-*":               "Oiled paper pane (Birch)",
+	"expres:block-paperpane-oak-*":                 "Oiled paper pane (Oak)",
+	"expres:block-paperpane-maple-*":               "Oiled paper pane (Maple)",
+	"expres:block-paperpane-pine-*":                "Oiled paper pane (Pine)",
+	"expres:block-paperpane-acacia-*":              "Oiled paper pane (Acacia)",
+	"expres:block-paperpane-kapok-*":               "Oiled paper pane (Kapok)",
+	"expres:block-paperpane-baldcypress-*":         "Oiled paper pane (Bald cypress)",
+	"expres:block-paperpane-larch-*":               "Oiled paper pane (Larch)",
+	"expres:block-paperpane-redwood-*":             "Oiled paper pane (Redwood)",
+	"expres:block-paperpane-ebony-*":               "Oiled paper pane (Ebony)",
+	"expres:block-paperpane-walnut-*":              "Oiled paper pane (Walnut)",
+	"expres:block-paperpane-purpleheart-*":         "Oiled paper pane (Purpleheart)",   
+	
+	
+	"expres:item-crushed-nativecopper":             "Crushed copper",
+	"expres:item-crushed-nativegold":               "Crushed gold",
+	"expres:item-crushed-phosphorite":              "Crushed phosphorite",
+	"expres:item-crushed-pentlandite":              "Crushed pentlandite",
+	"expres:item-crushed-rhodochrosite":            "Crushed rhodochrosite",
+	
+
+	"game:item-flaxfibers":                         "Raw flax fibers",
+		"game:itemdesc-flaxfibers":                     "8 of them can be turned into twine.",
+	
+	"expres:item-fibers-flax-treated":              "Washed flax fibers",
+		"expres:itemdesc-fibers-flax-treated":          "4 of them can be turned into twine.",
+	
+	"expres:item-fibers-sinew-raw":                 "Sinew strands",
+		"expres:itemdesc-fibers-sinew-raw":             "4 of them can be turned into sinew cordage.",
+	
+	"expres:item-thread-sinew":                     "Sinew cordage",
+	
+		"expres:item-handbooktitle-expres:thread-sinew":   "Other uses",
+		"expres:item-handbooktext-expres:thread-sinew":    "Sinew cordage can be used to repair damaged clothing by 5%. Holding the cordage with your mouse pointer, <hk>leftmouse</hk> click on the piece of clothing or armor to be repaired, in your Character inventory.",
+	
+	"expres:item-fibers-bark-raw":                  "Bark strands",
+	"expres:itemdesc-fibers-bark-raw":                  "4 of them can be turned into bark cordage.",
+	   
+	"expres:item-thread-bark":                      "Bark cordage",
+		"expres:item-handbooktitle-expres:thread-bark":     "Other uses",
+		"expres:item-handbooktext-expres:thread-bark":      "Bark cordage can be used to repair damaged clothing by 5%. Holding the cordage with your mouse pointer, <hk>leftmouse</hk> click on the piece of clothing or armor to be repaired, in your Character inventory.",
+	
+	"expres:item-metalwire-copper":                 "Copper wire",
+	"expres:item-metalwire-lead":                   "Lead wire",
+	"expres:item-metalwire-zinc":                   "Zinc wire",
+	"expres:item-metalwire-brass":                  "Brass wire",
+	"expres:item-metalwire-tinbronze":              "Tin bronze wire",
+	"expres:item-metalwire-bismuthbronze":          "Bismuth bronze wire",
+	"expres:item-metalwire-blackbronze":            "Black bronze wire",
+	"expres:item-metalwire-iron":                   "Iron wire",
+	"expres:item-metalwire-gold":                   "Gold wire",
+	"expres:item-metalwire-silver":                 "Silver wire",
+	"expres:item-metalwire-meteoriciron":           "Meteoric iron wire",
+	"expres:item-metalwire-steel":                  "Steel wire",
+	
+	
+	"game:block-sieve-linen":                       "Sieve",
+	"game:block-sieve-copper":                      "Copper sieve",
+	"game:block-sieve-tinbronze":                   "Tin bronze sieve",
+	"game:block-sieve-bismuthbronze":               "Bismuth bronze sieve",
+	"game:block-sieve-blackbronze":                 "Black bronze sieve",
+	
+	
+	"expres:item-bark-aged":                        "Aged tree bark",
+	"expres:item-bark-birch":                       "Birch tree bark",
+	   "expres:itemdesc-bark-birch":                "Can be processed into bark strands.",
+	"expres:item-bark-oak":                         "Oak tree bark",
+	"expres:item-bark-maple":                       "Maple tree bark",
+	"expres:item-bark-pine":                        "Pine tree bark",
+	"expres:item-bark-acacia":                      "Acacia tree bark",
+	"expres:item-bark-kapok":                       "Kapok tree bark",
+	"expres:item-bark-baldcypress":                 "Bald cypress tree bark",
+	"expres:item-bark-larch":                       "Larch tree bark",
+	"expres:item-bark-redwood":                     "Redwood tree bark",
+	   "expres:itemdesc-bark-redwood":              "Can be processed into bark strands.",
+	"expres:item-bark-ebony":                       "Ebony tree bark",
+	"expres:item-bark-walnut":                      "Walnut tree bark",
+	"expres:item-bark-purpleheart":                 "Purpleheart tree bark",
+	
+	
+	"game:item-basket-normal-bark":                 "Hand basket (bark)",
+	"game:block-bark-stationarybasket-*":           "Bark chest",
+	
+	"game:block-skep-bark-empty-*":                 "Empty bark skep",
+	"game:block-skep-bark-populated-*":             "Populated bark skep",
+	"game:block-skep-bark-harvestable-*":           "Harvestable bark skep",
+	
+	"game:block-baskettrap-bark":                   "Bark basket trap",
+	"game:block-baskettrap-bark-destroyed":         "Destroyed bark basket trap",
+	
+	
+	"expres:block-fencebarbwire-*":                 "Barbed wire fence",
+	"expres:block-gatebarbwire-*":                  "Barbed wire gate",
+	
+	"expres:block-handbooktitle-expres:block-fencebarbwire":     "Additional properties:",
+	"expres:block-handbooktext-expres:block-fencebarbwire":      "Barbed wire fences slightly damage players and creatures on touch, excluding animals that have been domesticated to at least 3 generations."
+	
+
+}

@@ -1,0 +1,28 @@
+[
+
+{
+	ingredientPattern: "RG,SR",
+	requiresTrait: "clothier",
+	ingredients: {
+		"R": { type: "item", code: "game:cloth-red", quantity: 2 },
+		"S": { type: "item", code: "game:sewingkit" },
+		"G": { type: "item", code: "expres:metalwire-gold", quantity: 1 }
+	},
+	width: 2,
+	height: 2,
+	output: { type: "item", code: "game:clothes-head-fortune-tellers-scarf"  }
+},
+{
+	ingredientPattern: "GGG,SRR,_G_",
+	requiresTrait: "clothier",
+	ingredients: {
+		"R": { type: "item", code: "game:cloth-red", quantity: 2 },
+		"S": { type: "item", code: "game:sewingkit" },
+		"G": { type: "item", code: "expres:metalwire-gold", quantity: 1 }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "game:clothes-waist-fortune-teller-hip-scarf"  }
+}
+
+]

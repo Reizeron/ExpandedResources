@@ -1,0 +1,14 @@
+[
+	{
+		ingredientPattern: "FKF,FGF,FFF",
+		ingredients: {
+			"K": { type: "item", code: "game:knife-*", isTool: true },
+			"F": { type: "item", code: "expres:bark-*", name: "wood", allowedVariants: ["birch"], quantity: 4 },
+			"G": { type: "item", code: "game:drygrass", quantity: 9 }
+		},
+		width: 3,
+		height: 3,
+		name: "improvised wood armor",
+		output: { type: "item", code: "game:armor-body-improvised-wood"  }
+	}
+]

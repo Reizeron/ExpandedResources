@@ -1,0 +1,8 @@
+[
+	{
+		file: "game:recipes/cooking/potash.json",
+		op: "add",
+		path: "/enabled",
+		value: "false"
+	}
+]

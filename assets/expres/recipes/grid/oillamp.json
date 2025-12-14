@@ -1,0 +1,41 @@
+[
+
+{
+	ingredientPattern: "F	B",
+	ingredients: {
+		"B": { type: "block", code: "game:bowl-*-fired", name: "color" },
+		"F": { type: "item", code: "game:flaxfibers" }
+	},
+	width: 1,
+	height: 2,
+	attributes: {
+		liquidContainerProps: {
+			requiresContent: { type: "item", code: "expres:oil-*" },
+			requiresLitres: 1,
+			consumeContainer: true
+		}
+	},
+	output: { type: "block", code: "game:oillamp-{color}-up", quantity: 1  }
+},
+
+{
+	ingredientPattern: "F	B",
+	ingredients: {
+		"B": { type: "block", code: "game:bowl-*-fired", name: "color" },
+		"F": { type: "item", code: "expres:fibers-*", name: "fiber", allowedVariants: ["flax-treated", "bark-raw"] }
+	},
+	width: 1,
+	height: 2,
+	attributes: {
+		liquidContainerProps: {
+			requiresContent: { type: "item", code: "expres:oil-*" },
+			requiresLitres: 1,
+			consumeContainer: true
+		}
+	},
+	output: { type: "block", code: "game:oillamp-{color}-up", quantity: 1  }
+}
+
+
+
+]

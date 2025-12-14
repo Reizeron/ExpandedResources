@@ -1,0 +1,21 @@
+[
+  {
+    "op": "add",
+    "path": "/combustiblePropsByType",
+    "value": {
+      "*-sealace": {
+        "meltingPoint": 600,
+        "meltingDuration": 30,
+        "smeltingType": "convert",
+        "smeltedStack": {
+          "type": "item",
+          "code": "expres:ash-kelp",
+          "stacksize": 1
+        },
+		"requiresContainer": "false"
+      }
+    },
+    "file": "game:blocktypes/plant/aquatic/oneblocktall.json",
+    "side": "Server"
+  }
+]

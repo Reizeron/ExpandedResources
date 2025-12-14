@@ -1,0 +1,56 @@
+{
+	code: "lyeportion",
+	class: "ItemLiquidPortion",
+	matterState: "liquid",
+	variantgroups: [
+		{ code:"type", states: ["kelp", "soda", "wood", "potash"] }
+	],
+	attributes: {
+		handbook: {
+			ignoreCreativeInvStacks: true,
+			exclude: false
+		},
+		waterTightContainerProps: {
+			containable: true,
+			isopaque: true,
+			itemsPerLitre: 100,
+			textureByType: { 
+				"*-kelp":	{ base: "game:block/liquid/dye/green",		alpha: 50 },
+				"*-soda":	{ base: "game:block/liquid/limewater",		alpha: 50 },
+				"*-wood":	{ base: "game:block/liquid/dye/brown",		alpha: 50 },
+				"*-potash":	{ base: "game:block/liquid/dye/orange",		alpha: 50 }
+			},
+			isOpaqueByType: {
+				"*": false
+			},			
+			allowSpill: true,
+			whenSpilled: { 
+				action: "DropContents",
+				stack: { type: "item", code: "expres:lyeportion-{type}" } 
+			}
+		}
+	},
+	shape: { base: "game:item/liquid" },
+	textureByType: { 
+		"*-kelp":	{ base: "game:block/liquid/dye/green",		alpha: 50 },
+		"*-soda":	{ base: "game:block/liquid/limewater",		alpha: 50 },
+		"*-wood":	{ base: "game:block/liquid/dye/brown",		alpha: 50 },
+		"*-potash":	{ base: "game:block/liquid/dye/orange",		alpha: 50 }
+	},	
+	creativeinventoryStacks: [ { tabs: ["general", "liquids"], stacks: [ { type: "block", code: "game:woodbucket", attributes: { ucontents: [ { type:"item", code: "expres:lyeportion-{type}", makefull: true } ] } } ] } ],
+	maxstacksize: 5000,
+	materialDensity: 200,
+	guiTransform: {
+		translation: { x: 0, y: 1, z: 0 },
+		rotation: { x: 123, y: -33, z: -13 },
+		origin: { x: 0.5, y: 0, z: 0.5 },
+		scale: 1.4
+	},
+	fpHandTransform: {
+		translation: { x: 0, y: 0, z: 0 },
+		rotation: { x: 25, y: 157, z: -5 }
+	},
+	tpHandTransform: {
+		translation: { x: -1.5, y: -1, z: -1.4 }
+	}
+}

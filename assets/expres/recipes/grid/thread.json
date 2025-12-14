@@ -1,0 +1,24 @@
+[
+
+{
+	ingredientPattern: "FF	FF",
+	ingredients: {
+		"F": { type: "item", code: "expres:fibers-sinew-raw" }
+	},
+	width: 2,
+	height: 2,
+	output: { type: "item", code: "expres:thread-sinew"  }
+},
+
+{
+	ingredientPattern: "FF	FF",
+	ingredients: {
+		"F": { type: "item", code: "expres:fibers-bark-raw" }
+	},
+	width: 2,
+	height: 2,
+	output: { type: "item", code: "expres:thread-bark"  }
+},
+
+
+]

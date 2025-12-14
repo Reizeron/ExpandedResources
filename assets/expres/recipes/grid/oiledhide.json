@@ -1,0 +1,161 @@
+[
+	{
+		enabled: false,
+		ingredientPattern: "F,H",
+		ingredients: {
+			"F": { type: "block", code: "game:bowl-*-fired", name: "color", quantity: 1 },
+			"H": { type: "item", code: "game:hide-*-small", name:"type", allowedVariants: ["raw", "salted"], quantity: 1 }
+		},
+		shapeless: false,
+		width: 1,
+		height: 2,
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "expres:oil-*" },
+				requiresLitres: 0.25,
+				consumeContainer: false
+			}
+		},
+		output: { type: "item", code: "game:hide-oiled-small", quantity: 1 }
+	},
+	
+	{
+		enabled: false,
+		ingredientPattern: "F,H",
+		ingredients: {
+			"F": { type: "block", code: "game:bowl-*-fired", name: "color", quantity: 1 },
+			"H": { type: "item", code: "game:hide-*-medium", name:"type", allowedVariants: ["raw", "salted"], quantity: 1 }
+		},
+		shapeless: false,
+		width: 1,
+		height: 2,
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "expres:oil-*" },
+				requiresLitres: 0.5,
+				consumeContainer: false
+			}
+		},
+		output: { type: "item", code: "game:hide-oiled-medium", quantity: 1 }
+	},
+	
+	{
+		enabled: false,
+		ingredientPattern: "F,H",
+		ingredients: {
+			"F": { type: "block", code: "game:bowl-*-fired", name: "color", quantity: 1 },
+			"H": { type: "item", code: "game:hide-*-large", name:"type", allowedVariants: ["raw", "salted"], quantity: 1 }
+		},
+		shapeless: false,
+		width: 1,
+		height: 2,
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "expres:oil-*" },
+				requiresLitres: 1,
+				consumeContainer: false
+			}
+		},
+		output: { type: "item", code: "game:hide-oiled-large", quantity: 1 }
+	},
+	
+	{
+		enabled: false,
+		ingredientPattern: "F,H",
+		ingredients: {
+			"F": { type: "block", code: "game:bowl-*-fired", name: "color", quantity: 1 },
+			"H": { type: "item", code: "game:hide-*-huge", name:"type", allowedVariants: ["raw", "salted"], quantity: 1 }
+		},
+		shapeless: false,
+		width: 1,
+		height: 2,
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "expres:oil-*" },
+				requiresLitres: 2,
+				consumeContainer: false
+			}
+		},
+		output: { type: "item", code: "game:hide-oiled-huge" }
+	},
+
+
+	{
+		enabled: false,
+		ingredientPattern: "F,H",
+		ingredients: {
+			"F": { type: "block", code: "game:bowl-*-fired", name: "color", quantity: 1 },
+			"H": { type: "item", code: "game:hide-raw-bear-*-complete", name: "species", quantity: 1, allowedVariants: ["panda", "sun"] },
+		},
+		shapeless: false,
+		width: 1,
+		height: 2,
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "expres:oil-*" },
+				requiresLitres: 1,
+				consumeContainer: false
+			}
+		},
+		output: { type: "item", code: "game:hide-oiled-bear-{species}-complete" }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "F,H",
+		ingredients: {
+			"F": { type: "block", code: "game:bowl-*-fired", name: "color", quantity: 1 },
+			"H": { type: "item", code: "game:hide-raw-bear-*-complete", name: "species", quantity: 1, allowedVariants: ["black", "brown", "polar"] },
+		},
+		shapeless: false,
+		width: 1,
+		height: 2,
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "expres:oil-*" },
+				requiresLitres: 2,
+				consumeContainer: false
+			}
+		},
+		output: { type: "item", code: "game:hide-oiled-bear-{species}-complete" }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "F,H",
+		ingredients: {
+			"F": { type: "block", code: "game:bowl-*-fired", name: "color", quantity: 1 },
+			"H": { type: "item", code: "game:hide-salted-bear-*-complete", name: "species", quantity: 1, allowedVariants: ["panda", "sun"] },
+		},
+		recipegroup: 1,
+		shapeless: false,
+		width: 1,
+		height: 2,
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "expres:oil-*" },
+				requiresLitres: 1,
+				consumeContainer: false
+			}
+		},
+		output: { type: "item", code: "game:hide-oiled-bear-{species}-complete" }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "F,H",
+		ingredients: {
+			"F": { type: "block", code: "game:bowl-*-fired", name: "color", quantity: 1 },
+			"H": { type: "item", code: "game:hide-salted-bear-*-complete", name: "species", quantity: 1, allowedVariants: ["black", "brown", "polar"] },
+		},
+		recipegroup: 1,
+		shapeless: false,
+		width: 1,
+		height: 2,
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "expres:oil-*" },
+				requiresLitres: 2,
+				consumeContainer: false
+			}
+		},
+		output: { type: "item", code: "game:hide-oiled-bear-{species}-complete" }
+	}
+]

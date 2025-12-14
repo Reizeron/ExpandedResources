@@ -1,0 +1,29 @@
+[
+
+{
+	"file": "game:blocktypes/reed/baskettrap.json",
+	"op": "addmerge",
+	"path": "/variantgroups/0/states/-",
+	"value": "bark"
+},
+{
+	"file": "game:blocktypes/reed/baskettrap.json",
+	"op": "addmerge",
+	"path": "/attributes/destroyedDrops/0/codeByType",
+	"value": { "baskettrap-bark": "expres:fibers-bark-raw" }
+},
+{
+	"file": "game:blocktypes/reed/baskettrap.json",
+	"op": "addmerge",
+	"path": "/texturesByType",
+	"value": {
+		"*-bark": {
+			"sidesWE": { base: "expres:block/bark/basket-normal-westeast" },
+			"sidesSN": { base: "expres:block/bark/basket-normal-northsouth" },
+			"lid": { base: "expres:block/bark/basket-normal-lid" },
+		}
+	}
+}
+
+
+]

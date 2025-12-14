@@ -1,0 +1,10 @@
+{
+		ingredientPattern: "__K,PP_,PP_",
+		ingredients: {
+			"K": { type: "item", code: "game:knife-*", isTool: true },
+			"P": { type: "item", code: "expres:fibers-bark-raw", quantity: 2 }
+		},
+		width: 3,
+		height: 3,
+		output: { type: "block", code: "game:rushmat"  }
+}

@@ -1,0 +1,14 @@
+[
+
+{
+	ingredientPattern: "SSS,BBB,SSS",
+	ingredients: {
+		"S": { type: "item", code: "game:stick" },
+		"B": { type: "item", code: "expres:bark-*", name: "wood", allowedVariants: ["birch", "redwood"], quantity: 2 }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "item", code: "game:shield-crude", quantity: 1  }
+}
+
+]

@@ -1,0 +1,31 @@
+[
+{
+	"file": "game:blocktypes/wood/woodtyped/log-debarked.json",
+	"op": "move",
+	"frompath": "/combustiblePropsByType/*",
+	"path": "/combustibleProps"
+},
+{
+	"file": "game:blocktypes/wood/woodtyped/log-debarked.json",
+	"op": "addmerge",
+	"path": "/combustibleProps",
+	"value": {
+		"meltingPoint": 600,
+		"meltingDuration": 30,
+		"smeltedRatio": 4,
+		"smeltingType": "convert",
+		"smeltedStack": { "type": "item", "code": "expres:ash-wood" },
+		"requiresContainer": "false"
+	}
+},
+{
+	"file": "game:blocktypes/wood/woodtyped/log-debarked.json",
+	"op": "addmerge",
+	"path": "/combustiblePropsByType",
+	"value": {
+		"@debarkedlog-(birch|oak|maple|walnut)-.*": {
+			"smeltedRatio": 2
+		}
+	}
+}
+]

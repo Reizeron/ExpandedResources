@@ -1,0 +1,258 @@
+[
+  {
+    "op": "add",
+    "path": "/crushingPropsByType/ore-bountiful-nativecopper-*",
+    "value": {
+      "crushedStack": {
+        "type": "item",
+        "code": "expres:crushed-nativecopper"
+      },
+      "quantity": {
+        "avg": 2.33
+      },
+      "hardnessTier": 2
+    },
+    "file": "game:itemtypes/resource/ore-graded.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/crushingPropsByType/ore-bountiful-quartz_nativegold-*",
+    "value": {
+      "crushedStack": {
+        "type": "item",
+        "code": "expres:crushed-nativegold"
+      },
+      "quantity": {
+        "avg": 2.33
+      },
+      "hardnessTier": 3
+    },
+    "file": "game:itemtypes/resource/ore-graded.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/crushingPropsByType/ore-bountiful-pentlandite-*",
+    "value": {
+      "crushedStack": {
+        "type": "item",
+        "code": "expres:crushed-pentlandite"
+      },
+      "quantity": {
+        "avg": 2.33
+      },
+      "hardnessTier": 4
+    },
+    "file": "game:itemtypes/resource/ore-graded.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/crushingPropsByType/ore-bountiful-rhodochrosite-*",
+    "value": {
+      "crushedStack": {
+        "type": "item",
+        "code": "expres:crushed-rhodochrosite"
+      },
+      "quantity": {
+        "avg": 2.33
+      },
+      "hardnessTier": 4
+    },
+    "file": "game:itemtypes/resource/ore-graded.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/crushingPropsByType/ore-medium-nativecopper-*",
+    "value": {
+      "crushedStack": {
+        "type": "item",
+        "code": "expres:crushed-nativecopper"
+      },
+      "quantity": {
+        "avg": 1.33
+      },
+      "hardnessTier": 2
+    },
+    "file": "game:itemtypes/resource/ore-graded.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/crushingPropsByType/ore-medium-quartz_nativegold-*",
+    "value": {
+      "crushedStack": {
+        "type": "item",
+        "code": "expres:crushed-nativegold"
+      },
+      "quantity": {
+        "avg": 1.33
+      },
+      "hardnessTier": 3
+    },
+    "file": "game:itemtypes/resource/ore-graded.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/crushingPropsByType/ore-medium-pentlandite-*",
+    "value": {
+      "crushedStack": {
+        "type": "item",
+        "code": "expres:crushed-pentlandite"
+      },
+      "quantity": {
+        "avg": 1.33
+      },
+      "hardnessTier": 4
+    },
+    "file": "game:itemtypes/resource/ore-graded.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/crushingPropsByType/ore-medium-rhodochrosite-*",
+    "value": {
+      "crushedStack": {
+        "type": "item",
+        "code": "expres:crushed-rhodochrosite"
+      },
+      "quantity": {
+        "avg": 1.33
+      },
+      "hardnessTier": 4
+    },
+    "file": "game:itemtypes/resource/ore-graded.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/crushingPropsByType/ore-poor-nativecopper-*",
+    "value": {
+      "crushedStack": {
+        "type": "item",
+        "code": "expres:crushed-nativecopper"
+      },
+      "quantity": {
+        "avg": 1
+      },
+      "hardnessTier": 2
+    },
+    "file": "game:itemtypes/resource/ore-graded.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/crushingPropsByType/ore-poor-quartz_quartz_nativegold-*",
+    "value": {
+      "crushedStack": {
+        "type": "item",
+        "code": "expres:crushed-nativegold"
+      },
+      "quantity": {
+        "avg": 1
+      },
+      "hardnessTier": 3
+    },
+    "file": "game:itemtypes/resource/ore-graded.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/crushingPropsByType/ore-poor-pentlandite-*",
+    "value": {
+      "crushedStack": {
+        "type": "item",
+        "code": "expres:crushed-pentlandite"
+      },
+      "quantity": {
+        "avg": 1
+      },
+      "hardnessTier": 4
+    },
+    "file": "game:itemtypes/resource/ore-graded.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/crushingPropsByType/ore-poor-rhodochrosite-*",
+    "value": {
+      "crushedStack": {
+        "type": "item",
+        "code": "expres:crushed-rhodochrosite"
+      },
+      "quantity": {
+        "avg": 1
+      },
+      "hardnessTier": 4
+    },
+    "file": "game:itemtypes/resource/ore-graded.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/crushingPropsByType/ore-rich-nativecopper-*",
+    "value": {
+      "crushedStack": {
+        "type": "item",
+        "code": "expres:crushed-nativecopper"
+      },
+      "quantity": {
+        "avg": 1.66
+      },
+      "hardnessTier": 2
+    },
+    "file": "game:itemtypes/resource/ore-graded.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/crushingPropsByType/ore-rich-quartz_nativegold-*",
+    "value": {
+      "crushedStack": {
+        "type": "item",
+        "code": "expres:crushed-nativegold"
+      },
+      "quantity": {
+        "avg": 1.66
+      },
+      "hardnessTier": 3
+    },
+    "file": "game:itemtypes/resource/ore-graded.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/crushingPropsByType/ore-rich-pentlandite-*",
+    "value": {
+      "crushedStack": {
+        "type": "item",
+        "code": "expres:crushed-pentlandite"
+      },
+      "quantity": {
+        "avg": 1.66
+      },
+      "hardnessTier": 4
+    },
+    "file": "game:itemtypes/resource/ore-graded.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/crushingPropsByType/ore-rich-rhodochrosite-*",
+    "value": {
+      "crushedStack": {
+        "type": "item",
+        "code": "expres:crushed-rhodochrosite"
+      },
+      "quantity": {
+        "avg": 1.66
+      },
+      "hardnessTier": 4
+    },
+    "file": "game:itemtypes/resource/ore-graded.json",
+    "side": "Server"
+  }
+]

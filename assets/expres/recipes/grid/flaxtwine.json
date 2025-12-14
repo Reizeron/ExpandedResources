@@ -1,0 +1,23 @@
+[
+
+{
+	ingredientPattern: "FF	FF",
+	ingredients: {
+		"F": { type: "item", code: "game:flaxfibers", quantity: 2 }
+	},
+	width: 2,
+	height: 2,
+	output: { type: "item", code: "game:flaxtwine"  }
+},
+
+{
+	ingredientPattern: "FF	FF",
+	ingredients: {
+		"F": { type: "item", code: "expres:fibers-flax-treated" }
+	},
+	width: 2,
+	height: 2,
+	output: { type: "item", code: "game:flaxtwine"  }
+}
+
+]

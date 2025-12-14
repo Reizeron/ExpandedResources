@@ -1,0 +1,42 @@
+[
+
+{
+	"file": "game:blocktypes/wood/woodtyped/log.json",
+	"op": "move",
+	"frompath": "/combustiblePropsByType/*",
+	"path": "/combustibleProps"
+},
+{
+	"file": "game:blocktypes/wood/woodtyped/log.json",
+	"op": "addmerge",
+	"path": "/combustibleProps",
+	"value": {
+		"meltingPoint": 600,
+		"meltingDuration": 30,
+		"smeltedRatio": 2,
+		"smeltingType": "convert",
+		"smeltedStack": { "type": "item", "code": "expres:ash-wood" },
+		"requiresContainer": "false"
+	}
+},
+{
+	"file": "game:blocktypes/wood/woodtyped/log.json",
+	"op": "addmerge",
+	"path": "/combustiblePropsByType",
+	"value": {
+		"log-*-birch-*": {
+			"smeltedRatio": 1,
+		},
+		"log-*-oak-*": {
+			"smeltedRatio": 1,
+		},
+		"log-*-maple-*": {
+			"smeltedRatio": 1,
+		},
+		"log-*-walnut-*": {
+			"smeltedRatio": 1,
+		}
+	}
+}
+
+]

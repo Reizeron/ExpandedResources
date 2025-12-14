@@ -1,0 +1,36 @@
+[
+  {
+    "op": "add",
+    "path": "/attributes/juiceablePropertiesByType",
+    "value": {
+      "*-soybean": {
+        "litresPerItem": 0.15625,
+        "liquidStack": {
+          "type": "item",
+          "code": "expres:oil-{type}",
+          "stacksize": 1
+        },
+        "pressedStack": {
+          "type": "item",
+          "code": "expres:pressedmash-{type}",
+          "stacksize": 1
+        }
+      },
+      "*-peanut": {
+        "litresPerItem": 0.15625,
+        "liquidStack": {
+          "type": "item",
+          "code": "expres:oil-{type}",
+          "stacksize": 1
+        },
+        "pressedStack": {
+          "type": "item",
+          "code": "expres:pressedmash-{type}",
+          "stacksize": 1
+        }
+      }
+    },
+    "file": "game:itemtypes/food/legume.json",
+    "side": "Server"
+  }
+]

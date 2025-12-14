@@ -1,0 +1,93 @@
+[
+  {
+    "op": "remove",
+    "path": "/allowedVariants",
+    "file": "game:blocktypes/wood/sieve.json",
+    "side": "Server"
+  },
+  {
+    "op": "remove",
+    "path": "/combustibleProps",
+    "file": "game:blocktypes/wood/sieve.json",
+    "side": "Server"
+  },
+  {
+    "op": "remove",
+    "path": "/durability",
+    "file": "game:blocktypes/wood/sieve.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/durabilityByType",
+    "value": {
+      "*-linen": 100,
+      "*-copper": 150,
+      "*-tinbronze": 200,
+      "*-bismuthbronze": 200,
+      "*-blackbronze": 200
+    },
+    "file": "game:blocktypes/wood/sieve.json",
+    "side": "Server"
+  },
+  {
+    "op": "remove",
+    "path": "/texturesbyType/*-bismuthbronze/white",
+    "file": "game:blocktypes/wood/sieve.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/texturesbyType/*-bismuthbronze/normal-westeast",
+    "value": {
+      "base": "block/metal/sheet/bismuthbronze1"
+    },
+    "file": "game:blocktypes/wood/sieve.json",
+    "side": "Server"
+  },
+  {
+    "op": "remove",
+    "path": "/texturesbyType/*-blackbronze/white",
+    "file": "game:blocktypes/wood/sieve.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/texturesbyType/*-blackbronze/normal-westeast",
+    "value": {
+      "base": "block/metal/sheet/blackbronze1"
+    },
+    "file": "game:blocktypes/wood/sieve.json",
+    "side": "Server"
+  },
+  {
+    "op": "remove",
+    "path": "/texturesbyType/*-copper/white",
+    "file": "game:blocktypes/wood/sieve.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/texturesbyType/*-copper/normal-westeast",
+    "value": {
+      "base": "block/metal/sheet/copper1"
+    },
+    "file": "game:blocktypes/wood/sieve.json",
+    "side": "Server"
+  },
+  {
+    "op": "remove",
+    "path": "/texturesbyType/*-tinbronze/white",
+    "file": "game:blocktypes/wood/sieve.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/texturesbyType/*-tinbronze/normal-westeast",
+    "value": {
+      "base": "block/metal/sheet/tinbronze1"
+    },
+    "file": "game:blocktypes/wood/sieve.json",
+    "side": "Server"
+  }
+]

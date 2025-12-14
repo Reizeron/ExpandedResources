@@ -1,0 +1,21 @@
+{
+	ingredient: {
+		type: "item",
+		code: "game:ingot-*",
+		name: "metal",
+		allowedVariants: [ "copper", "lead", "zinc", "brass", "tinbronze", "bismuthbronze", "blackbronze", "iron", "gold", "silver", "meteoriciron", "steel" ]
+	},
+	pattern: [[
+		"#########",
+		"________#",
+		"#########",
+		"#________",
+		"#########",
+		"________#",
+		"#########",
+		"#________",
+		"#########",
+	]],
+	name: "Wire",
+	output: { type: "item", code: "expres:metalwire-{metal}", stacksize: 4  }
+}

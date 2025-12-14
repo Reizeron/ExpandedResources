@@ -1,0 +1,30 @@
+[
+  {
+    "op": "add",
+    "path": "/attributes/fertilizerPropsByType",
+    "value": {
+      "powder-sylvite": {
+        "n": 0,
+        "p": 0,
+        "k": 60,
+        "permaboost": {
+          "n": 0,
+          "p": 0,
+          "k": 15,
+          "code": "potash"
+        }
+      }
+    },
+    "file": "game:itemtypes/resource/crushed/powder.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/attributes/fertilizerTextureCodeByType",
+    "value": {
+      "powder-sylvite": "potash"
+    },
+    "file": "game:itemtypes/resource/crushed/powder.json",
+    "side": "Server"
+  }
+]

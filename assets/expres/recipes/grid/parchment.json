@@ -1,0 +1,15 @@
+[
+	{
+		ingredientPattern: "P,T,S",
+		recipeGroup: 1,
+		shapeless: true,
+		ingredients: {
+			"P": { type: "item", code: "game:pulp-linen", quantity: 3 },
+			"S": { type: "block", code: "game:sieve-*", quantity: 1, isTool: true, toolDurabilityCost: 2 },
+			"T": { type: "item", code: "expres:starch", quantity: 1 }
+		},
+		width: 1,
+		height: 3,
+		output: { type: "item", code: "game:paper-parchment", quantity: 1 }
+	}
+]

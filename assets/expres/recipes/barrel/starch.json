@@ -1,0 +1,12 @@
+[
+	{
+		code: "starchfromdough",
+		sealHours: 24,
+		ingredients: [
+			{ type: "item", code: "game:waterportion", litres: 1, consumeLitres: 0 },
+			{ type: "item", code: "game:dough-*", name: "dough", quantity: 2, allowedVariants: [ "spelt", "rye", "rice", "cassava", "amaranth" ] }
+		],
+		output: { type: "item", code: "expres:starch", stackSize: 1 }
+	}
+	
+]

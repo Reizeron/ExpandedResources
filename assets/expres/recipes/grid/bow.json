@@ -1,0 +1,92 @@
+[
+
+	{
+		ingredientPattern: "_ST	S_T	_ST",
+		ingredients: {
+			"S": { type: "item", code: "game:stick" },
+			"T": { type: "item", code: "expres:thread-*", name: "material", allowedVariants: ["sinew", "bark"] }
+		},
+		width: 3,
+		height: 3,
+		output: { type: "item", code: "game:bow-simple", quantity: 1  }
+	},
+
+	{
+		ingredientPattern: "_FT	BLT	_FT",
+		recipeGroup: 1,
+		ingredients: {
+			"B": { type: "item", code: "game:bowstave-long-dry" },
+			"T": { type: "item", code: "game:flaxtwine" },
+			"L": { type: "item", code: "game:*", name: "leather", allowedVariants: ["hide-pelt-small", "hide-pelt-medium", "leather-normal-plain"] },
+			"F": { type: "item", code: "game:*", name: "finish", allowedVariants: ["fat", "resin", "beeswax"] }
+		},
+		width: 3,
+		height: 3,
+		output: { type: "item", code: "game:bow-long", quantity: 1  }
+	},
+	
+	{
+		ingredientPattern: "_FT	BLT	_FT",
+		recipeGroup: 2,
+		ingredients: {
+			"B": { type: "item", code: "game:bowstave-long-dry" },
+			"T": { type: "item", code: "expres:thread-*", name: "material", allowedVariants: ["sinew", "bark"] },
+			"L": { type: "item", code: "game:*", name: "leather", allowedVariants: ["hide-pelt-small", "hide-pelt-medium", "leather-normal-plain"] },
+			"F": { type: "item", code: "game:*", name: "finish", allowedVariants: ["fat", "resin", "beeswax"] }
+		},
+		width: 3,
+		height: 3,
+		output: { type: "item", code: "game:bow-long", quantity: 1  }
+	},
+	
+	{
+		
+		ingredientPattern: "GFT	BLT	SFT",
+		requiresTrait: "bowyer",
+		recipeGroup: 1,
+		ingredients: {
+			"B": { type: "item", code: "game:bowstave-recurve-dry" },
+			"T": { type: "item", code: "game:flaxtwine" },
+			"L": { type: "item", code: "game:leather-normal-plain" },
+			"F": { type: "item", code: "game:bone" },
+			"G": { type: "block", code: "game:bowl-*-fired", name: "color", quantity: 1 },
+			"S": { type: "item", code: "expres:fibers-sinew-raw", quantity: 2 }
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "game:glueportion-*-hot" },
+				requiresLitres: 1,
+				consumeContainer: false
+			}
+		},
+		width: 3,
+		height: 3,
+		output: { type: "item", code: "game:bow-recurve", quantity: 1  }
+	},
+	
+	{
+		
+		ingredientPattern: "GFT	BLT	SFT",
+		requiresTrait: "bowyer",
+		recipeGroup: 1,
+		ingredients: {
+			"B": { type: "item", code: "game:bowstave-recurve-dry" },
+			"T": { type: "item", code: "expres:thread-*", name: "material", allowedVariants: ["sinew", "bark"] },
+			"L": { type: "item", code: "game:leather-normal-plain" },
+			"F": { type: "item", code: "game:bone" },
+			"G": { type: "block", code: "game:bowl-*-fired", name: "color", quantity: 1 },
+			"S": { type: "item", code: "expres:fibers-sinew-raw", quantity: 2 }
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "game:glueportion-*-hot" },
+				requiresLitres: 1,
+				consumeContainer: false
+			}
+		},
+		width: 3,
+		height: 3,
+		output: { type: "item", code: "game:bow-recurve", quantity: 1  }
+	}
+	
+]

@@ -1,0 +1,27 @@
+[
+	
+	{
+		ingredientPattern: "_K_	BBB",
+		ingredients: {
+			"K": { type: "item", code: "game:knife-*", isTool: true },
+			"B": { type: "item", code: "game:bushmeat-raw" }
+		},
+		width: 3,
+		height: 2,
+		output: { type: "item", code: "expres:fibers-sinew-raw", quantity: 1  }
+	},
+	
+	{
+		ingredientPattern: "_K_	BBB",
+		ingredients: {
+			"K": { type: "item", code: "game:knife-*", isTool: true },
+			"B": { type: "item", code: "expres:bark-*", name: "wood", allowedVariants: ["birch", "redwood"] }
+		},
+		width: 3,
+		height: 2,
+		output: { type: "item", code: "expres:fibers-bark-raw", quantity: 2  }
+	}
+	
+	
+	
+]

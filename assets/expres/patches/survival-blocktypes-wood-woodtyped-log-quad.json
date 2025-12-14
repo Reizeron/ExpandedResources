@@ -1,0 +1,57 @@
+[
+
+{
+	"file": "game:blocktypes/wood/woodtyped/log-quad.json",
+	"op": "move",
+	"frompath": "/combustiblePropsByType/*",
+	"path": "/combustibleProps"
+},
+{
+	"file": "game:blocktypes/wood/woodtyped/log-quad.json",
+	"op": "addmerge",
+	"path": "/combustibleProps",
+	"value": {
+		"meltingPoint": 600,
+		"meltingDuration": 30,
+		"smeltedRatioByType": {
+				"*-placed-*": 2,
+				"*-debarked-*": 4
+			},
+		"smeltingType": "convert",
+		"smeltedStack": { "type": "item", "code": "expres:ash-wood" },
+		"requiresContainer": "false"
+	}
+},
+{
+	"file": "game:blocktypes/wood/woodtyped/log-quad.json",
+	"op": "addmerge",
+	"path": "/combustiblePropsByType",
+	"value": {
+		"logquad-*-birch-ud": {
+			"smeltedRatioByType": {
+				"*-placed-*": 1,
+				"*-debarked-*": 2
+			}
+		},
+		"logquad-*-oak-ud": {
+			"smeltedRatioByType": {
+				"*-placed-*": 1,
+				"*-debarked-*": 2
+			}
+		},
+		"logquad-*-maple-ud": {
+			"smeltedRatioByType": {
+				"*-placed-*": 1,
+				"*-debarked-*": 2
+			}
+		},
+		"logquad-*-walnut-ud": {
+			"smeltedRatioByType": {
+				"*-placed-*": 1,
+				"*-debarked-*": 2
+			}
+		}
+	}
+}
+
+]

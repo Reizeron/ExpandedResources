@@ -1,0 +1,95 @@
+{
+	code: "oil",
+	class: "ItemLiquidPortion",
+	matterState: "liquid",
+	variantgroups: [
+		{ code:"type", states: ["lard", "ghee", "flax", "sunflower", "olive", "soybean", "peanut", "rice", "walnut"] }
+	],
+	attributes: {
+		handbook: {
+			ignoreCreativeInvStacks: true,
+			excludeByType: {
+				"*-ghee": true
+			}
+		},
+		waterTightContainerProps: {
+			containable: true,
+			isopaque: true,
+			itemsPerLitre: 100,
+			textureByType: { 
+				"*-lard":		{ base: "game:block/liquid/dye/white",		alpha: 200 },
+				"*-ghee":		{ base: "game:block/liquid/honey",			alpha: 200 },
+				"*-flax":		{ base: "game:block/liquid/honey",			alpha: 150 },
+				"*-sunflower":	{ base: "game:block/liquid/honey",			alpha: 150 },
+				"*-olive":		{ base: "expres:block/liquid/oil/olive",	alpha: 150 },
+				"*-soy":		{ base: "game:block/liquid/honey",			alpha: 150 },
+				"*-peanut":		{ base: "game:block/liquid/honey",			alpha: 150 },
+				"*-rice":		{ base: "game:block/liquid/honey",			alpha: 150 },
+				"*-walnut":		{ base: "expres:block/liquid/oil/olive",	alpha: 150 },
+				"*":			{ base: "game:block/liquid/honey",			alpha: 150 }
+			},
+			isOpaqueByType: {
+				"*-lard":	true,
+				"*":		false
+			},			
+			allowSpill: true,
+			whenSpilled: { 
+				action: "DropContents",
+				stack: { type: "item", code: "expres:oil-{type}" } 
+			}
+		}
+	},
+	nutritionPropsPerLitreByType: {
+		"*-lard":		{ satiety: 200, foodcategory: "Protein" },
+		"*-ghee":		{ satiety: 200, foodcategory: "Dairy" }
+	},
+	transitionableProps: [
+		{
+			type: "Perish",
+			freshHoursByType: { 
+				"*-lard":		{ avg: 1296 },
+				"*-ghee":		{ avg: 2592 },
+				"*-flax":		{ avg: 648 },
+				"*-sunflower":	{ avg: 1296 },
+				"*-olive":		{ avg: 2592 },
+				"*-soybean":	{ avg: 1296 },
+				"*-peanut":		{ avg: 1296 },
+				"*-rice":		{ avg: 1296 },
+				"*-walnut":		{ avg: 1296 },
+				"*":			{ avg: 1296 }
+			},
+			transitionHours: { avg: 48 },
+			transitionedStack: { type: "item", code: "game:rot" },
+			transitionRatio: 0.005
+		}
+	],
+	shape: { base: "game:item/liquid" },
+	textureByType: { 
+		"*-lard":		{ base: "game:block/liquid/dye/white",		alpha: 200 },
+		"*-ghee":		{ base: "game:block/liquid/honey",			alpha: 200 },
+		"*-flax":		{ base: "game:block/liquid/honey",			alpha: 150 },
+		"*-sunflower":	{ base: "game:block/liquid/honey",			alpha: 150 },
+		"*-olive":		{ base: "expres:block/liquid/oil/olive",	alpha: 150 },
+		"*-soy":		{ base: "game:block/liquid/honey",			alpha: 150 },
+		"*-peanut":		{ base: "game:block/liquid/honey",			alpha: 150 },
+		"*-rice":		{ base: "game:block/liquid/honey",			alpha: 150 },
+		"*-walnut":		{ base: "expres:block/liquid/oil/olive",	alpha: 150 },
+		"*":			{ base: "game:block/liquid/honey",			alpha: 150 }
+	},	
+	creativeinventoryStacks: [ { tabs: ["general", "liquids"], stacks: [ { type: "block", code: "game:woodbucket", attributes: { ucontents: [ { type:"item", code: "expres:oil-{type}", makefull: true } ] } } ] } ],
+	maxstacksize: 5000,
+	materialDensity: 200,
+	guiTransform: {
+		translation: { x: 0, y: 1, z: 0 },
+		rotation: { x: 123, y: -33, z: -13 },
+		origin: { x: 0.5, y: 0, z: 0.5 },
+		scale: 1.4
+	},
+	fpHandTransform: {
+		translation: { x: 0, y: 0, z: 0 },
+		rotation: { x: 25, y: 157, z: -5 }
+	},
+	tpHandTransform: {
+		translation: { x: -1.5, y: -1, z: -1.4 }
+	}
+}

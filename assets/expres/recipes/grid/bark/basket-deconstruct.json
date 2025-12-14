@@ -1,0 +1,14 @@
+[
+{
+	ingredientPattern: "KB",
+	ingredients: {
+		"K": { type: "item", code: "game:knife-*", isTool: true },
+		"B": { type: "item", code: "game:basket-normal-bark" }
+	},
+	name: "basket",
+	width: 2,
+	height: 1,
+	shapeless: true,
+	output: { type: "item", code: "expres:fibers-bark-raw", quantity: 5 }
+}
+]

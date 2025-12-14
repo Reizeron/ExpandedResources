@@ -1,0 +1,15 @@
+[
+  {
+    "op": "remove",
+    "path": "/attributes/fertilizerProps/permaboost",
+    "file": "game:itemtypes/resource/crushed/potash.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/attributes/fertilizerProps/k",
+    "value": 50,
+    "file": "game:itemtypes/resource/crushed/potash.json",
+    "side": "Server"
+  }
+]

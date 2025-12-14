@@ -1,0 +1,49 @@
+[
+  {
+    "op": "add",
+    "path": "/attributes/juiceablePropertiesByType",
+    "value": {
+      "*-flax": {
+        "litresPerItem": 0.15625,
+        "liquidStack": {
+          "type": "item",
+          "code": "expres:oil-{type}",
+          "stacksize": 1
+        },
+        "pressedStack": {
+          "type": "item",
+          "code": "expres:pressedmash-{type}",
+          "stacksize": 1
+        }
+      },
+      "*-rice": {
+        "litresPerItem": 0.15625,
+        "liquidStack": {
+          "type": "item",
+          "code": "expres:oil-{type}",
+          "stacksize": 1
+        },
+        "pressedStack": {
+          "type": "item",
+          "code": "expres:pressedmash-{type}",
+          "stacksize": 1
+        }
+      },
+      "*-sunflower": {
+        "litresPerItem": 0.15625,
+        "liquidStack": {
+          "type": "item",
+          "code": "expres:oil-{type}",
+          "stacksize": 1
+        },
+        "pressedStack": {
+          "type": "item",
+          "code": "expres:pressedmash-{type}",
+          "stacksize": 1
+        }
+      }
+    },
+    "file": "game:itemtypes/food/grain.json",
+    "side": "Server"
+  }
+]

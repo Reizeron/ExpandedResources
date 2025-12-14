@@ -1,0 +1,44 @@
+[
+  {
+    "op": "remove",
+    "path": "/drops",
+    "file": "game:blocktypes/plant/aquatic/seagrass.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/combustiblePropsByType",
+    "value": {
+      "*": {
+        "meltingPoint": 600,
+        "meltingDuration": 30,
+        "smeltingType": "convert",
+        "smeltedStack": {
+          "type": "item",
+          "code": "expres:ash-kelp",
+          "stacksize": 1
+        },
+		"requiresContainer": "false"
+      }
+    },
+    "file": "game:blocktypes/plant/aquatic/seagrass.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/dropsByType",
+    "value": {
+      "*-seagrass-*": [
+        {
+          "type": "block",
+          "code": "aquatic-seagrass-{type}-section",
+          "quantity": {
+            "avg": 1
+          }
+        }
+      ]
+    },
+    "file": "game:blocktypes/plant/aquatic/seagrass.json",
+    "side": "Server"
+  }
+]

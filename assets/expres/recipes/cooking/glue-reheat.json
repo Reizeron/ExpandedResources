@@ -1,0 +1,69 @@
+[
+
+{
+	code: "game:glueportion-animal-cold",
+	perishableProps: {
+		type: "Harden",
+		freshHours: { avg: 4 },
+		transitionHours: { avg: 0.01 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "game:glueportion-animal-cold" }
+	},
+	shape: { base: "game:block/food/meal/liquid" },
+	ingredients: [
+		{ 
+			code: "hardenedglue", 
+			validStacks: [  { type: "item", code: "game:glueportion-animal-cold" } ],
+			minQuantity: 1,
+			maxQuantity: 1,
+			portionSizeLitres: 1
+		}
+	],
+	cooksInto: { type: "Item", code: "game:glueportion-animal-hot", quantity: 100 }
+},
+
+{
+	code: "game:glueportion-starch-cold",
+	perishableProps: {
+		type: "Harden",
+		freshHours: { avg: 4 },
+		transitionHours: { avg: 0.01 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "game:glueportion-starch-cold" }
+	},
+	shape: { base: "game:block/food/meal/liquid" },
+	ingredients: [
+		{ 
+			code: "hardenedglue", 
+			validStacks: [  { type: "item", code: "game:glueportion-starch-cold" } ],
+			minQuantity: 1,
+			maxQuantity: 1,
+			portionSizeLitres: 1
+		}
+	],
+	cooksInto: { type: "Item", code: "game:glueportion-starch-hot", quantity: 100 }
+},
+
+{
+	code: "game:glueportion-casein-cold",
+	perishableProps: {
+		type: "Harden",
+		freshHours: { avg: 4 },
+		transitionHours: { avg: 0.01 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "game:glueportion-casein-cold" }
+	},
+	shape: { base: "game:block/food/meal/liquid" },
+	ingredients: [
+		{ 
+			code: "hardenedglue", 
+			validStacks: [  { type: "item", code: "game:glueportion-casein-cold" } ],
+			minQuantity: 1,
+			maxQuantity: 1,
+			portionSizeLitres: 1
+		}
+	],
+	cooksInto: { type: "Item", code: "game:glueportion-casein-hot", quantity: 100 }
+}
+
+]

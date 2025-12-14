@@ -1,0 +1,23 @@
+[
+	{
+		ingredientPattern: "WPW	PWP	WPW",
+		ingredients: {
+			"P": { type: "item", code: "game:plank-*", name: "wood", quantity: 1 },
+			"W": { type: "item", code: "expres:metalwire-*", name: "metal", allowedVariants: ["copper", "tinbronze", "bismuthbronze", "blackbronze"] }
+		},
+		width: 3,
+		height: 3,
+		output: { type: "block", code: "game:sieve-{metal}", quantity: 1  }
+	},
+	
+	{
+		ingredientPattern: "WPW	PWP	WPW",
+		ingredients: {
+			"P": { type: "item", code: "game:plank-*", name: "wood", quantity: 1 },
+			"W": { type: "item", code: "expres:thread-*", name: "material", allowedVariants: ["sinew", "bark"] }
+		},
+		width: 3,
+		height: 3,
+		output: { type: "block", code: "game:sieve-linen", quantity: 1  }
+	},
+]

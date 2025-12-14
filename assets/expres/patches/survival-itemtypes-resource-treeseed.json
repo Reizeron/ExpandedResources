@@ -1,0 +1,23 @@
+[
+  {
+    "op": "add",
+    "path": "/attributesByType/*-walnut",
+    "value": {
+      "juiceableProperties": {
+        "litresPerItem": 1,
+        "liquidStack": {
+          "type": "item",
+          "code": "expres:oil-walnut",
+          "stacksize": 1
+        },
+        "pressedStack": {
+          "type": "item",
+          "code": "expres:pressedmash-walnut",
+          "stacksize": 1
+        }
+      }
+    },
+    "file": "game:itemtypes/resource/treeseed.json",
+    "side": "Server"
+  }
+]

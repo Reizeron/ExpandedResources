@@ -1,0 +1,82 @@
+[
+	{
+		code: "peltsmall",
+		sealHours: 48,
+		ingredients: [
+			{ type: "item", code: "expres:oil-*", litres: 0.2, consumeLitres: 0.2, name: "oil", allowedVariants: ["lard", "ghee", "flax", "sunflower", "olive", "soybean", "peanut", "rice", "walnut"] },
+			{ type: "item", code: "game:hide-*-small", name: "state", quantity: 1, allowedVariants: ["raw", "salted"] }
+		],
+		output: { type: "item", code: "game:hide-pelt-small", stackSize: 1 }
+	},
+	
+	{
+		code: "peltmedium",
+		sealHours: 48,
+		ingredients: [
+			{ type: "item", code: "expres:oil-*", litres: 0.4, consumeLitres: 0.4, name: "oil", allowedVariants: ["lard", "ghee", "flax", "sunflower", "olive", "soybean", "peanut", "rice", "walnut"] },
+			{ type: "item", code: "game:hide-*-medium", name: "state", quantity: 1, allowedVariants: ["raw", "salted"] }
+		],
+		output: { type: "item", code: "game:hide-pelt-medium", stackSize: 1 }
+	},
+	
+	{
+		code: "peltlarge",
+		sealHours: 48,
+		ingredients: [
+			{ type: "item", code: "expres:oil-*", litres: 0.8, consumeLitres: 0.8, name: "oil", allowedVariants: ["lard", "ghee", "flax", "sunflower", "olive", "soybean", "peanut", "rice", "walnut"] },
+			{ type: "item", code: "game:hide-*-large", name: "state", quantity: 1, allowedVariants: ["raw", "salted"] }
+		],
+		output: { type: "item", code: "game:hide-pelt-large", stackSize: 1 }
+	},
+	
+	{
+		code: "pelthuge",
+		sealHours: 48,
+		ingredients: [
+			{ type: "item", code: "expres:oil-*", litres: 1.6, consumeLitres: 1.6, name: "oil", allowedVariants: ["lard", "ghee", "flax", "sunflower", "olive", "soybean", "peanut", "rice", "walnut"] },
+			{ type: "item", code: "game:hide-*-huge", name: "state", quantity: 1, allowedVariants: ["raw", "salted"] }
+		],
+		output: { type: "item", code: "game:hide-pelt-huge", stackSize: 1 }
+	},
+	
+	
+	
+	{
+		code: "peltbearlarge",
+		sealHours: 48,
+		ingredients: [
+			{ type: "item", code: "expres:oil-*", litres: 0.8, consumeLitres: 0.8, name: "oil", allowedVariants: ["lard", "ghee", "flax", "sunflower", "olive", "soybean", "peanut", "rice", "walnut"] },
+			{ type: "item", code: "game:hide-raw-bear-*-complete", name: "species", quantity: 1, allowedVariants: ["panda", "sun"] }
+		],
+		output: { type: "item", code: "game:hide-pelt-bear-{species}-complete" }
+	},
+	{
+		code: "peltbearhuge",
+		sealHours: 48,
+		ingredients: [
+			{ type: "item", code: "expres:oil-*", litres: 1.6, consumeLitres: 1.6, name: "oil", allowedVariants: ["lard", "ghee", "flax", "sunflower", "olive", "soybean", "peanut", "rice", "walnut"] },
+			{ type: "item", code: "game:hide-raw-bear-*-complete", name: "species", quantity: 1, allowedVariants: ["black", "brown", "polar"] },
+		],
+		output: { type: "item", code: "game:hide-pelt-bear-{species}-complete" }
+	},
+	
+	{
+		code: "peltbearsaltlarge",
+		sealHours: 48,
+		ingredients: [
+			{ type: "item", code: "expres:oil-*", litres: 0.8, consumeLitres: 0.8, name: "oil", allowedVariants: ["lard", "ghee", "flax", "sunflower", "olive", "soybean", "peanut", "rice", "walnut"] },
+			{ type: "item", code: "game:hide-salted-bear-*-complete", name: "species", quantity: 1, allowedVariants: ["panda", "sun"] }
+		],
+		output: { type: "item", code: "game:hide-pelt-bear-{species}-complete" }
+	},
+	{
+		code: "peltbearsalthuge",
+		sealHours: 48,
+		ingredients: [
+			{ type: "item", code: "expres:oil-*", litres: 1.6, consumeLitres: 1.6, name: "oil", allowedVariants: ["lard", "ghee", "flax", "sunflower", "olive", "soybean", "peanut", "rice", "walnut"] },
+			{ type: "item", code: "game:hide-salted-bear-*-complete", name: "species", quantity: 1, allowedVariants: ["black", "brown", "polar"] },
+		],
+		output: { type: "item", code: "game:hide-pelt-bear-{species}-complete" }
+	}	
+	
+]

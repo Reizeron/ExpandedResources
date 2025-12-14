@@ -1,0 +1,61 @@
+[
+
+{
+	ingredientPattern: "WGW	GLG	WGW",
+	ingredients: {
+		"G": { type: "item", code: "expres:glasslump-*", allowedVariants: ["plain"], name: "color" },
+		"L": { type: "item", code: "expres:metalwire-*", name: "metal", allowedVariants: ["lead", "zinc"], quantity: 2 },
+		"W": { type: "item", code: "game:plank-*", allowedVariants: ["birch", "oak", "maple", "pine", "acacia", "kapok", "aged", "ebony", "purpleheart", "baldcypress", "redwood", "walnut", "larch"], name: "wood" }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "block", code: "game:glasspane-leaded-{wood}-ew", quantity: 4  }
+},
+
+
+{
+	ingredientPattern: "WGW	GLG	WGW",
+	ingredients: {
+		"G": { type: "item", code: "expres:glasslump-*", allowedVariants: ["quartz"], name: "color" },
+		"L": { type: "item", code: "expres:metalwire-*", name: "metal", allowedVariants: ["lead", "zinc"], quantity: 2 },
+		"W": { type: "item", code: "game:plank-*", allowedVariants: ["birch", "oak", "maple", "pine", "acacia", "kapok", "aged", "ebony", "purpleheart", "baldcypress", "redwood", "walnut", "larch"], name: "wood" }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "block", code: "expres:windowpane-quartz-{wood}-ew", quantity: 4  }
+},
+
+{
+	ingredientPattern: "WGW	GLG	WGW",
+	ingredients: {
+		"G": { type: "item", code: "game:clearquartz" },
+		"L": { type: "item", code: "expres:metalwire-*", name: "metal", allowedVariants: ["lead", "zinc"], quantity: 2 },
+		"W": { type: "item", code: "game:plank-*", allowedVariants: ["birch", "oak", "maple", "pine", "acacia", "kapok", "aged", "ebony", "purpleheart", "baldcypress", "redwood", "walnut", "larch"], name: "wood" }
+	},
+	width: 3,
+	height: 3,
+	output: { type: "block", code: "game:glasspane-leaded-{wood}-ew", quantity: 4  }
+},
+
+
+{
+	ingredientPattern: "WPW	PBP	WPW",
+	ingredients: {
+		"P": { type: "item", code: "game:paper-parchment" },
+		"B": { type: "block", code: "game:bowl-*-fired", name: "color" },
+		"W": { type: "item", code: "game:plank-*", allowedVariants: ["birch", "oak", "maple", "pine", "acacia", "kapok", "aged", "ebony", "purpleheart", "baldcypress", "redwood", "walnut", "larch"], name: "wood" }
+	},
+	attributes: {
+		liquidContainerProps: {
+				requiresContent: { type: "item", code: "expres:oil-*" },
+				requiresLitres: 1,
+				consumeContainer: false
+		}
+	},
+	width: 3,
+	height: 3,
+	output: { type: "block", code: "expres:paperpane-{wood}-ew", quantity: 4  }
+}
+
+
+]

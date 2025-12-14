@@ -1,0 +1,85 @@
+[
+  {
+    "op": "replace",
+    "path": "/attributes/handbook/groupBy/0",
+    "value": "glueportion-*-{state}",
+    "file": "game:itemtypes/liquid/glueportion.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/attributes/inContainerTexture/base",
+    "value": "expres:block/liquid/glue-{type}-{state}",
+    "file": "game:itemtypes/liquid/glueportion.json",
+    "side": "Server"
+  },
+  {
+    "op": "remove",
+    "path": "/attributes/repairgainByType/*-hot",
+    "file": "game:itemtypes/liquid/glueportion.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/attributes/repairgainByType/*-animal-hot",
+    "value": 0.25001,
+    "file": "game:itemtypes/liquid/glueportion.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/attributes/repairgainByType/*-casein-hot",
+    "value": 0.20001,
+    "file": "game:itemtypes/liquid/glueportion.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/attributes/repairgainByType/*-pitch-hot",
+    "value": 0.33334,
+    "file": "game:itemtypes/liquid/glueportion.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/attributes/repairgainByType/*-starch-hot",
+    "value": 0.16667,
+    "file": "game:itemtypes/liquid/glueportion.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/attributes/waterTightContainerProps/texture/base",
+    "value": "expres:block/liquid/glue-{type}-{state}",
+    "file": "game:itemtypes/liquid/glueportion.json",
+    "side": "Server"
+  },
+  {
+    "op": "replace",
+    "path": "/texture/base",
+    "value": "expres:block/liquid/glue-{type}-{state}",
+    "file": "game:itemtypes/liquid/glueportion.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/variantgroups/0/states/1",
+    "value": "animal",
+    "file": "game:itemtypes/liquid/glueportion.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/variantgroups/0/states/2",
+    "value": "starch",
+    "file": "game:itemtypes/liquid/glueportion.json",
+    "side": "Server"
+  },
+  {
+    "op": "add",
+    "path": "/variantgroups/0/states/3",
+    "value": "casein",
+    "file": "game:itemtypes/liquid/glueportion.json",
+    "side": "Server"
+  }
+]

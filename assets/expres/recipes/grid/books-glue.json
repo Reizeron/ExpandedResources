@@ -1,0 +1,268 @@
+[
+	
+	
+	{
+		ingredientPattern: "_L,BP,_M",
+		ingredients: {
+			"B": { type: "item", code: "game:bowl-*-fired", quantity: 1 },
+			"L": { type: "item", code: "game:leather-normal-plain", quantity: 1 },
+			"M": { type: "item", code: "game:leather-normal-plain", quantity: 1 },
+			"P": { type: "item", code: "game:paper-parchment", quantity: 8 }
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "game:glueportion-*-hot" },
+				requiresLitres: 1,
+				consumeContainer: false
+			}
+		},
+		width: 2,
+		height: 3,
+		name: "book",
+		output: { type: "item", code: "game:book-normal-brickred"  }
+	},	
+	
+	{
+		ingredientPattern: "_L,BP,_M",
+		ingredients: {
+			"B": { type: "item", code: "game:bowl-*-fired", quantity: 1 },
+			"L": { type: "item", code: "game:leather-normal-red", quantity: 1 },
+			"M": { type: "item", code: "game:leather-normal-red", quantity: 1 },
+			"P": { type: "item", code: "game:paper-parchment", quantity: 8 }
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "game:glueportion-*-hot" },
+				requiresLitres: 1,
+				consumeContainer: false
+			}
+		},
+		width: 2,
+		height: 3,
+		name: "book",
+		output: { type: "item", code: "game:book-normal-cherryred"  }
+	},
+	{
+		ingredientPattern: "_L,BP,_M",
+		ingredients: {
+			"B": { type: "item", code: "game:bowl-*-fired", quantity: 1 },
+			"L": { type: "item", code: "game:leather-normal-yellow", quantity: 1 },
+			"M": { type: "item", code: "game:leather-normal-plain", quantity: 1 },
+			"P": { type: "item", code: "game:paper-parchment", quantity: 8 }
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "game:glueportion-*-hot" },
+				requiresLitres: 1,
+				consumeContainer: false
+			}
+		},
+		width: 2,
+		height: 3,
+		name: "book",
+		output: { type: "item", code: "game:book-normal-darkbeige"  }
+	},
+	{
+		ingredientPattern: "_L,BP,_M",
+		ingredients: {
+			"B": { type: "item", code: "game:bowl-*-fired", quantity: 1 },
+			"L": { type: "item", code: "game:leather-normal-gray", quantity: 1 },
+			"M": { type: "item", code: "game:leather-normal-black", quantity: 1 },
+			"P": { type: "item", code: "game:paper-parchment", quantity: 8 }
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "game:glueportion-*-hot" },
+				requiresLitres: 1,
+				consumeContainer: false
+			}
+		},
+		width: 2,
+		height: 3,
+		name: "book",
+		output: { type: "item", code: "game:book-normal-darkgray"  }
+	},
+	{
+		ingredientPattern: "_L,BP,_M",
+		ingredients: {
+			"B": { type: "item", code: "game:bowl-*-fired", quantity: 1 },
+			"L": { type: "item", code: "game:leather-normal-green", quantity: 1 },
+			"M": { type: "item", code: "game:leather-normal-black", quantity: 1 },
+			"P": { type: "item", code: "game:paper-parchment", quantity: 8 }
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "game:glueportion-*-hot" },
+				requiresLitres: 1,
+				consumeContainer: false
+			}
+		},
+		width: 2,
+		height: 3,
+		name: "book",
+		output: { type: "item", code: "game:book-normal-darkgreen"  }
+	},
+	{
+		ingredientPattern: "_L,BP,_M",
+		ingredients: {
+			"B": { type: "item", code: "game:bowl-*-fired", quantity: 1 },
+			"L": { type: "item", code: "game:leather-normal-green", quantity: 1 },
+			"M": { type: "item", code: "game:leather-normal-gray", quantity: 1 },
+			"P": { type: "item", code: "game:paper-parchment", quantity: 8 }
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "game:glueportion-*-hot" },
+				requiresLitres: 1,
+				consumeContainer: false
+			}
+		},
+		width: 2,
+		height: 3,
+		name: "book",
+		output: { type: "item", code: "game:book-normal-darkolive"  }
+	},
+	{
+		ingredientPattern: "_L,BP,_M",
+		ingredients: {
+			"B": { type: "item", code: "game:bowl-*-fired", quantity: 1 },
+			"L": { type: "item", code: "game:leather-normal-gray", quantity: 1 },
+			"M": { type: "item", code: "game:leather-normal-gray", quantity: 1 },
+			"P": { type: "item", code: "game:paper-parchment", quantity: 8 }
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "game:glueportion-*-hot" },
+				requiresLitres: 1,
+				consumeContainer: false
+			}
+		},
+		width: 2,
+		height: 3,
+		name: "book",
+		output: { type: "item", code: "game:book-normal-gray"  }
+	},
+	{
+		ingredientPattern: "_L,BP,_M",
+		ingredients: {
+			"B": { type: "item", code: "game:bowl-*-fired", quantity: 1 },
+			"L": { type: "item", code: "game:leather-normal-yellow", quantity: 1 },
+			"M": { type: "item", code: "game:leather-normal-green", quantity: 1 },
+			"P": { type: "item", code: "game:paper-parchment", quantity: 8 }
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "game:glueportion-*-hot" },
+				requiresLitres: 1,
+				consumeContainer: false
+			}
+		},
+		width: 2,
+		height: 3,
+		name: "book",
+		output: { type: "item", code: "game:book-normal-olive"  }
+	},
+	{
+		ingredientPattern: "_L,BP,_M",
+		ingredients: {
+			"B": { type: "item", code: "game:bowl-*-fired", quantity: 1 },
+			"L": { type: "item", code: "game:leather-normal-orange", quantity: 1 },
+			"M": { type: "item", code: "game:leather-normal-orange", quantity: 1 },
+			"P": { type: "item", code: "game:paper-parchment", quantity: 8 }
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "game:glueportion-*-hot" },
+				requiresLitres: 1,
+				consumeContainer: false
+			}
+		},
+		width: 2,
+		height: 3,
+		name: "book",
+		output: { type: "item", code: "game:book-normal-orange"  }
+	},
+	{
+		ingredientPattern: "_L,BP,_M",
+		ingredients: {
+			"B": { type: "item", code: "game:bowl-*-fired", quantity: 1 },
+			"L": { type: "item", code: "game:leather-normal-orange", quantity: 1 },
+			"M": { type: "item", code: "game:leather-normal-plain", quantity: 1 },
+			"P": { type: "item", code: "game:paper-parchment", quantity: 8 }
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "game:glueportion-*-hot" },
+				requiresLitres: 1,
+				consumeContainer: false
+			}
+		},
+		width: 2,
+		height: 3,
+		name: "book",
+		output: { type: "item", code: "game:book-normal-orangebrown"  }
+	},
+	{
+		ingredientPattern: "_L,BP,_M",
+		ingredients: {
+			"B": { type: "item", code: "game:bowl-*-fired", quantity: 1 },
+			"L": { type: "item", code: "game:leather-normal-purple", quantity: 1 },
+			"M": { type: "item", code: "game:leather-normal-purple", quantity: 1 },
+			"P": { type: "item", code: "game:paper-parchment", quantity: 8 }
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "game:glueportion-*-hot" },
+				requiresLitres: 1,
+				consumeContainer: false
+			}
+		},
+		width: 2,
+		height: 3,
+		name: "book",
+		output: { type: "item", code: "game:book-normal-purple"  }
+	},
+	{
+		ingredientPattern: "_L,BP,_M",
+		ingredients: {
+			"B": { type: "item", code: "game:bowl-*-fired", quantity: 1 },
+			"L": { type: "item", code: "game:leather-normal-orange", quantity: 1 },
+			"M": { type: "item", code: "game:leather-normal-purple", quantity: 1 },
+			"P": { type: "item", code: "game:paper-parchment", quantity: 8 }
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "game:glueportion-*-hot" },
+				requiresLitres: 1,
+				consumeContainer: false
+			}
+		},
+		width: 2,
+		height: 3,
+		name: "book",
+		output: { type: "item", code: "game:book-normal-purpleorange"  }
+	},
+	{
+		ingredientPattern: "_L,BP,_M",
+		ingredients: {
+			"B": { type: "item", code: "game:bowl-*-fired", quantity: 1 },
+			"L": { type: "item", code: "game:leather-normal-blue", quantity: 1 },
+			"M": { type: "item", code: "game:leather-normal-green", quantity: 1 },
+			"P": { type: "item", code: "game:paper-parchment", quantity: 8 }
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "game:glueportion-*-hot" },
+				requiresLitres: 1,
+				consumeContainer: false
+			}
+		},
+		width: 2,
+		height: 3,
+		name: "book",
+		output: { type: "item", code: "game:book-normal-teal"  }
+	}	
+	
+	
+	
+]
